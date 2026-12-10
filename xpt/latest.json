@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 87,
-  "file": "xpt/GamepadMasterXPT-87.exe",
+  "build": 88,
+  "file": "xpt/GamepadMasterXPT-88.exe",
   "size": 23956480,
-  "sha256": "56c0c0060e28a163bf07477861f75cfc4bdb753809c028f297cf95a50fc8e5fa",
-  "notes": "Test update: build 87 has the same features as build 86."
+  "sha256": "c8515943fa29bed4a2c49d8eb3459840994ab5da56ac630bdf824934aecba94c",
+  "notes": "Apex 5 screen crop, GIF frame range, animation switch; app updates."
 }
