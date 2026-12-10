@@ -1,0 +1,9 @@
+{
+  "edition": "admin",
+  "version": "1.0.0 RC",
+  "build": 88,
+  "file": "admin/GamepadMasterExclusive-88.exe",
+  "size": 23953408,
+  "sha256": "82e5505882ba8546ffc0aa27439fb0eef947982074b426580a5a525b133cbc75",
+  "notes": "App updates: the Admin Edition now finds and installs new versions by itself."
+}
