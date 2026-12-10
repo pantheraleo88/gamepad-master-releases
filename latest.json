@@ -1,0 +1,9 @@
+{
+  "edition": "xpt",
+  "version": "1.0.0 RC",
+  "build": 86,
+  "file": "xpt/GamepadMasterXPT-86.exe",
+  "size": 23956480,
+  "sha256": "5700161644da5fe88d9557c2446eb071d0e325dc8095650709f7a31494adb2ce",
+  "notes": "Update checks: Gamepad Master XPT Edition now finds and installs new versions by itself."
+}
