@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 90,
-  "file": "xpt/GamepadMasterXPT-90.exe",
-  "size": 24228864,
-  "sha256": "8610cfc89478f4f34412ab11da8e427a601dc5440add5f78eface6cd52199923",
-  "notes": "Xbox Series X|S controller picture."
+  "build": 98,
+  "file": "xpt/GamepadMasterXPT-98.exe",
+  "size": 24382464,
+  "sha256": "961069786b17fd83b3ed9b2bedaf9ed31f11058f884d4dca1f5986244fbec166",
+  "notes": "Build 98: DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes (accent colours) and the shop in every edition."
 }
