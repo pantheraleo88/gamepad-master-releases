@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 98,
-  "file": "admin/GamepadMasterExclusive-98.exe",
-  "size": 24377856,
-  "sha256": "6392f29d0e3bf31cb9daaa5605769fde4452aeac3fb9aadbcb5c318ddec91c82",
-  "notes": "Build 98: DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes (accent colours) and the shop in every edition."
+  "build": 103,
+  "file": "admin/GamepadMasterExclusive-103.exe",
+  "size": 24446464,
+  "sha256": "6a2f5e342828b96c3ef4eae5be8a462d1d00dcac7a69b23b2b6fed79de13f30e",
+  "notes": "Build 103: Mojhon Storm support (settings, lights, button remapping incl. back buttons, macros on M1/M2); DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes and the shop in every edition"
 }
