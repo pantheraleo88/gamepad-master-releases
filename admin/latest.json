@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 103,
-  "file": "admin/GamepadMasterExclusive-103.exe",
-  "size": 24446464,
-  "sha256": "6a2f5e342828b96c3ef4eae5be8a462d1d00dcac7a69b23b2b6fed79de13f30e",
-  "notes": "Build 103: Mojhon Storm support (settings, lights, button remapping incl. back buttons, macros on M1/M2); DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes and the shop in every edition"
+  "build": 104,
+  "file": "admin/GamepadMasterExclusive-104.exe",
+  "size": 24446976,
+  "sha256": "cc8a64020341d8b49504897e687a66d4900a7c11d3358e7a6338e790a36da6e0",
+  "notes": "Build 104: Apex series back buttons drawn in their real layout (M1 over M3, M2 over M4). Includes build 103: Mojhon Storm support, DualSense fixes, Flydigi auto-save and faster saving, Collection Hall and Themes in every edition."
 }
