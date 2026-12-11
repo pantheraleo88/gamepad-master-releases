@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 103,
-  "file": "xpt/GamepadMasterXPT-103.exe",
-  "size": 24450048,
-  "sha256": "66c2d1c16fe3b0c95d0a521b051184304d11ab2e6844e1a5505b70dbef98403a",
-  "notes": "Build 103: Mojhon Storm support (settings, lights, button remapping incl. back buttons, macros on M1/M2); DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes and the shop in every edition"
+  "build": 104,
+  "file": "xpt/GamepadMasterXPT-104.exe",
+  "size": 24451072,
+  "sha256": "098bcf2d6b13c50b46cbf2fb066a8c526ca1dd1f6879030c2bfbf04ca6e8e166",
+  "notes": "Build 104: Apex series back buttons drawn in their real layout (M1 over M3, M2 over M4). Includes build 103: Mojhon Storm support, DualSense fixes, Flydigi auto-save and faster saving, Collection Hall and Themes in every edition."
 }
