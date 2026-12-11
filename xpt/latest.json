@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 98,
-  "file": "xpt/GamepadMasterXPT-98.exe",
-  "size": 24382464,
-  "sha256": "961069786b17fd83b3ed9b2bedaf9ed31f11058f884d4dca1f5986244fbec166",
-  "notes": "Build 98: DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes (accent colours) and the shop in every edition."
+  "build": 103,
+  "file": "xpt/GamepadMasterXPT-103.exe",
+  "size": 24450048,
+  "sha256": "66c2d1c16fe3b0c95d0a521b051184304d11ab2e6844e1a5505b70dbef98403a",
+  "notes": "Build 103: Mojhon Storm support (settings, lights, button remapping incl. back buttons, macros on M1/M2); DualSense no longer resets games' adaptive triggers or cancels Bluetooth vibration; Flydigi auto-save, faster saving, stick moves in macros; Collection Hall, Themes and the shop in every edition"
 }
