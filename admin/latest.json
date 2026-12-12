@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 108,
-  "file": "admin/GamepadMasterExclusive-108.exe",
-  "size": 24755200,
-  "sha256": "d3ab4c21a7f8a5dc2bf06554263d1742aea71fd7de1715ebbeb2a1f14862c837",
-  "notes": "Promotions from HuyGamer in the shop banner, sidebar, tester card and connect tips; staff accounts show Full access; the account card shows registered controllers."
+  "build": 109,
+  "file": "admin/GamepadMasterExclusive-109.exe",
+  "size": 24808448,
+  "sha256": "809821527e7e0dd08745eca1317488f4ad04ddc4636e1d3fc9eaf8e69be5a20f",
+  "notes": "Report bug button: send a description and the app's log to HuyGamer and see replies. The title bar shows the build number."
 }
