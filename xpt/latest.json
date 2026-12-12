@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 111,
-  "file": "xpt/GamepadMasterXPT-111.exe",
-  "size": 24877568,
-  "sha256": "16573485b28ff76b7f2c77118dc5573132ade5f299ba9fd46bd011c4df33261f",
-  "notes": "Settings saved to your account: Flydigi backups after each change (last 20, restore from Saved profiles), and your saved profiles and accent colour on every PC."
+  "build": 112,
+  "file": "xpt/GamepadMasterXPT-112.exe",
+  "size": 24888832,
+  "sha256": "757fc6871c9bf299a64bf3f10ca57701092b270a75aac6b4d33426fa37142a40",
+  "notes": "Settings \u2192 Privacy: privacy policy, Download my data and Delete my account. Report bug works on the sign-in screen. Updates now only come from HuyGamer's releases, and security fixes from the audit."
 }

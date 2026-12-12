@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 111,
-  "file": "main/GamepadMaster-111.exe",
-  "size": 24857088,
-  "sha256": "f7358f3381960c742d9d5f8bc31eed323f4c9d63951977dec956f50c937babe8",
-  "notes": "Settings saved to your account: Flydigi backups after each change (last 20, restore from Saved profiles), and your saved profiles and accent colour on every PC."
+  "build": 112,
+  "file": "main/GamepadMaster-112.exe",
+  "size": 24869888,
+  "sha256": "c87d8bcaba290c2c84bb8d93e7110a0c06d7f352cfe0df5eb522d29d18164b55",
+  "notes": "Settings \u2192 Privacy: privacy policy, Download my data and Delete my account. Report bug works on the sign-in screen. Updates now only come from HuyGamer's releases, and security fixes from the audit."
 }
