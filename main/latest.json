@@ -1,0 +1,9 @@
+{
+  "edition": "main",
+  "version": "1.0.0 RC",
+  "build": 107,
+  "file": "main/GamepadMaster-107.exe",
+  "size": 24684032,
+  "sha256": "3511f5f30f2228883aaf52b2068543210afd40015f73331e06ba31f40f008458",
+  "notes": "Updates can now come from the online server for every edition, add a controller from a photo of its label, and a tidier sidebar on short windows."
+}
