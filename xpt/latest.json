@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 104,
-  "file": "xpt/GamepadMasterXPT-104.exe",
-  "size": 24451072,
-  "sha256": "098bcf2d6b13c50b46cbf2fb066a8c526ca1dd1f6879030c2bfbf04ca6e8e166",
-  "notes": "Build 104: Apex series back buttons drawn in their real layout (M1 over M3, M2 over M4). Includes build 103: Mojhon Storm support, DualSense fixes, Flydigi auto-save and faster saving, Collection Hall and Themes in every edition."
+  "build": 106,
+  "file": "xpt/GamepadMasterXPT-106.exe",
+  "size": 24674304,
+  "sha256": "3ac92f0a2c6281103cc275ff644b022d72701fcb0f2007177485a39beb27a2ba",
+  "notes": "Build 106: Gamepad Master Online groundwork (sign-in, My controllers, unlock check) - switched off until HuyGamer turns it on."
 }
