@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 107,
-  "file": "xpt/GamepadMasterXPT-107.exe",
-  "size": 24709120,
-  "sha256": "7153fd852246c2ff447e0d37a7715d8d763f7a62fbc917c2569a1aa6cf630889",
-  "notes": "Updates can now come from the online server for every edition, add a controller from a photo of its label, and a tidier sidebar on short windows."
+  "build": 108,
+  "file": "xpt/GamepadMasterXPT-108.exe",
+  "size": 24759296,
+  "sha256": "b716205a25845cf25610fd07d604e02225bbc7e26e80dbc6dc47432bec8e79cd",
+  "notes": "Promotions from HuyGamer in the shop banner, sidebar, tester card and connect tips; staff accounts show Full access; the account card shows registered controllers."
 }
