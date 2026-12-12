@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 109,
-  "file": "main/GamepadMaster-109.exe",
-  "size": 24792576,
-  "sha256": "8f57d65c22dbe14247893c1810116713fc60ee1b6a443f8d2629bb4c7e01e244",
-  "notes": "Report bug button: send a description and the app's log to HuyGamer and see replies. The title bar shows the build number."
+  "build": 110,
+  "file": "main/GamepadMaster-110.exe",
+  "size": 24806400,
+  "sha256": "e116dc42b2308e5344382eecf247b0b13af1b8db8da1188f886bf11e2a90ea9a",
+  "notes": "Anonymous usage statistics (can be switched off in Settings) to help improve the app."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 109,
-  "file": "xpt/GamepadMasterXPT-109.exe",
-  "size": 24812032,
-  "sha256": "5499ace1845b2f9912e9f744131c7c4217c7358f33eb8437bad1b3f3dea68a53",
-  "notes": "Report bug button: send a description and the app's log to HuyGamer and see replies. The title bar shows the build number."
+  "build": 110,
+  "file": "xpt/GamepadMasterXPT-110.exe",
+  "size": 24825344,
+  "sha256": "32ff8035223cda5e70f8442da76c635e2f73aa097adce9a5d4781da63426e348",
+  "notes": "Anonymous usage statistics (can be switched off in Settings) to help improve the app."
 }
