@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 104,
-  "file": "admin/GamepadMasterExclusive-104.exe",
-  "size": 24446976,
-  "sha256": "cc8a64020341d8b49504897e687a66d4900a7c11d3358e7a6338e790a36da6e0",
-  "notes": "Build 104: Apex series back buttons drawn in their real layout (M1 over M3, M2 over M4). Includes build 103: Mojhon Storm support, DualSense fixes, Flydigi auto-save and faster saving, Collection Hall and Themes in every edition."
+  "build": 106,
+  "file": "admin/GamepadMasterExclusive-106.exe",
+  "size": 24669184,
+  "sha256": "77f6b31acd060b97052f5ccedb957133e4bd3218b856c8f1ad72f67e8d9cd364",
+  "notes": "Build 106: Gamepad Master Online groundwork (sign-in, My controllers, unlock check) - switched off until HuyGamer turns it on."
 }
