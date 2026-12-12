@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 112,
-  "file": "main/GamepadMaster-112.exe",
-  "size": 24869888,
-  "sha256": "c87d8bcaba290c2c84bb8d93e7110a0c06d7f352cfe0df5eb522d29d18164b55",
-  "notes": "Settings \u2192 Privacy: privacy policy, Download my data and Delete my account. Report bug works on the sign-in screen. Updates now only come from HuyGamer's releases, and security fixes from the audit."
+  "build": 113,
+  "file": "main/GamepadMaster-113.exe",
+  "size": 24876032,
+  "sha256": "ed7989c3c45e10f1ac370831e7b267cb98f868039ddcef1176028bc30bfd4666",
+  "notes": "Fixes Flydigi Vader 5 Pro (Dragon Ball Z edition) being shown as 'Flydigi controller (code 00)' when used with another Flydigi dongle, which stopped macro recording and its model features."
 }
