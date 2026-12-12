@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 106,
-  "file": "xpt/GamepadMasterXPT-106.exe",
-  "size": 24674304,
-  "sha256": "3ac92f0a2c6281103cc275ff644b022d72701fcb0f2007177485a39beb27a2ba",
-  "notes": "Build 106: Gamepad Master Online groundwork (sign-in, My controllers, unlock check) - switched off until HuyGamer turns it on."
+  "build": 107,
+  "file": "xpt/GamepadMasterXPT-107.exe",
+  "size": 24709120,
+  "sha256": "7153fd852246c2ff447e0d37a7715d8d763f7a62fbc917c2569a1aa6cf630889",
+  "notes": "Updates can now come from the online server for every edition, add a controller from a photo of its label, and a tidier sidebar on short windows."
 }
