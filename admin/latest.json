@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 107,
-  "file": "admin/GamepadMasterExclusive-107.exe",
-  "size": 24704512,
-  "sha256": "c80f0f327328bc4a576f1d056f325e676249ab23d1ff792f8cb1c37d234df750",
-  "notes": "Updates can now come from the online server for every edition, add a controller from a photo of its label, and a tidier sidebar on short windows."
+  "build": 108,
+  "file": "admin/GamepadMasterExclusive-108.exe",
+  "size": 24755200,
+  "sha256": "d3ab4c21a7f8a5dc2bf06554263d1742aea71fd7de1715ebbeb2a1f14862c837",
+  "notes": "Promotions from HuyGamer in the shop banner, sidebar, tester card and connect tips; staff accounts show Full access; the account card shows registered controllers."
 }
