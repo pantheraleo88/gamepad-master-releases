@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 110,
-  "file": "main/GamepadMaster-110.exe",
-  "size": 24806400,
-  "sha256": "e116dc42b2308e5344382eecf247b0b13af1b8db8da1188f886bf11e2a90ea9a",
-  "notes": "Anonymous usage statistics (can be switched off in Settings) to help improve the app."
+  "build": 111,
+  "file": "main/GamepadMaster-111.exe",
+  "size": 24857088,
+  "sha256": "f7358f3381960c742d9d5f8bc31eed323f4c9d63951977dec956f50c937babe8",
+  "notes": "Settings saved to your account: Flydigi backups after each change (last 20, restore from Saved profiles), and your saved profiles and accent colour on every PC."
 }

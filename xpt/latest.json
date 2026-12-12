@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 110,
-  "file": "xpt/GamepadMasterXPT-110.exe",
-  "size": 24825344,
-  "sha256": "32ff8035223cda5e70f8442da76c635e2f73aa097adce9a5d4781da63426e348",
-  "notes": "Anonymous usage statistics (can be switched off in Settings) to help improve the app."
+  "build": 111,
+  "file": "xpt/GamepadMasterXPT-111.exe",
+  "size": 24877568,
+  "sha256": "16573485b28ff76b7f2c77118dc5573132ade5f299ba9fd46bd011c4df33261f",
+  "notes": "Settings saved to your account: Flydigi backups after each change (last 20, restore from Saved profiles), and your saved profiles and accent colour on every PC."
 }
