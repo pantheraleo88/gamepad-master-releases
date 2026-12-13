@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 120,
-  "file": "admin/GamepadMasterExclusive-120.exe",
-  "size": 25222656,
-  "sha256": "7de4f1c48655110519f18101137e76e3bd0ecd2f28aff196a11558d4bdde99b7",
-  "notes": "Fixes macro recording: pressing Apply while recording now keeps what you recorded (it used to save an empty macro). Also writes the cause to the log if the app ever closes on its own."
+  "build": 121,
+  "file": "admin/GamepadMasterExclusive-121.exe",
+  "size": 25233408,
+  "sha256": "f200b885fe0be6814022fefd26416e58a47141690037d60192b1679e94c82611",
+  "notes": "Apex 5 / 6: the extra buttons are M1-M6, and buttons can be set to send M1-M6. Macros fold to one line for an easier list, and Delete sits at the top of each macro in red."
 }
