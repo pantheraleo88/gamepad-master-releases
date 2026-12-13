@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 114,
-  "file": "xpt/GamepadMasterXPT-114.exe",
-  "size": 25074176,
-  "sha256": "2c5aaaf45097a6b7dfd0bdaae26d17890a09b7632b3b9f0b64c0995622b7cb32",
-  "notes": "Vietnamese interface: pick English or Ti\u1ebfng Vi\u1ec7t in Settings. First start follows Windows' language."
+  "build": 115,
+  "file": "xpt/GamepadMasterXPT-115.exe",
+  "size": 25107456,
+  "sha256": "16cce87a298f9333584c17ea6bee82061a444096ec793dc6d2ccd8a41efd5940",
+  "notes": "Add by photo reads blurred labels better: it finds the label (next to a QR code or barcode), sharpens and enhances it, and reads Code 128 barcodes itself."
 }

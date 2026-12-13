@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 114,
-  "file": "main/GamepadMaster-114.exe",
-  "size": 25055232,
-  "sha256": "329410ecda5c3f2b749109c2c14f758dc35f458668672ac73ebeaecfe32c08b8",
-  "notes": "Vietnamese interface: pick English or Ti\u1ebfng Vi\u1ec7t in Settings. First start follows Windows' language."
+  "build": 115,
+  "file": "main/GamepadMaster-115.exe",
+  "size": 25087488,
+  "sha256": "17db9ff5bef2b89bb503920a919243c809f6ef122ae01bced5dff2dcc92217bd",
+  "notes": "Add by photo reads blurred labels better: it finds the label (next to a QR code or barcode), sharpens and enhances it, and reads Code 128 barcodes itself."
 }
