@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 116,
-  "file": "main/GamepadMaster-116.exe",
-  "size": 25160704,
-  "sha256": "94f8c2823ceb01c351a8a67358634e729e3a977d55e3cea13af07a62d9f16b78",
-  "notes": "New sign-in screen: the standard Sign in with Google button and a HuyGamer look, with the shop and community links."
+  "build": 117,
+  "file": "main/GamepadMaster-117.exe",
+  "size": 25201664,
+  "sha256": "566281c59a6caf85be10f697e3094f9a9c4b26a6d71c779f32ff58a8371701da",
+  "notes": "Profile: set your name (saved to your account) and a picture (kept on this PC). The app opens maximized and in Vietnamese, and the close button can minimize it to the system tray."
 }

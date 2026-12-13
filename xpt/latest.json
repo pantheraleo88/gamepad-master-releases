@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 116,
-  "file": "xpt/GamepadMasterXPT-116.exe",
-  "size": 25180672,
-  "sha256": "c7c9daf2444ec44189b1f0e8ca0558535b7324e2d9bc7ea30f6df01464f2e68f",
-  "notes": "New sign-in screen: the standard Sign in with Google button and a HuyGamer look, with the shop and community links."
+  "build": 117,
+  "file": "xpt/GamepadMasterXPT-117.exe",
+  "size": 25221120,
+  "sha256": "4e6af3a3e2db426478a16ca49270bf1223615ac80c9df9be8c52e13f94f530b0",
+  "notes": "Profile: set your name (saved to your account) and a picture (kept on this PC). The app opens maximized and in Vietnamese, and the close button can minimize it to the system tray."
 }
