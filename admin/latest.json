@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 124,
-  "file": "admin/GamepadMasterExclusive-124.exe",
-  "size": 25329152,
-  "sha256": "94dc654d6f7e4d50f21b813a0b520fb803c2f42a88d19358929f876259350075",
-  "notes": "Check now for app updates in Help and Settings, no restart needed."
+  "build": 125,
+  "file": "admin/GamepadMasterExclusive-125.exe",
+  "size": 25341952,
+  "sha256": "9e57bbda091e03b682b18d470dc5e2c3620ad21dc6f12f8ec32aae3fa9915a0e",
+  "notes": "Collection Hall redesign (totals, most-used bars, search, brand filter, cards or list); the same controller no longer shows twice."
 }
