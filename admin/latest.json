@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 113,
-  "file": "admin/GamepadMasterExclusive-113.exe",
-  "size": 24890880,
-  "sha256": "d598b4021c9b3782f13a65dd520cc6e0e3b845c450dd1e83b964b80533b27308",
-  "notes": "Fixes Flydigi Vader 5 Pro (Dragon Ball Z edition) being shown as 'Flydigi controller (code 00)' when used with another Flydigi dongle, which stopped macro recording and its model features."
+  "build": 114,
+  "file": "admin/GamepadMasterExclusive-114.exe",
+  "size": 25071616,
+  "sha256": "208e9d6035f108ad6400e6ff407f50f63836a9177f7c06076dc52bd82ab5478b",
+  "notes": "Vietnamese interface: pick English or Ti\u1ebfng Vi\u1ec7t in Settings. First start follows Windows' language."
 }
