@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 115,
-  "file": "xpt/GamepadMasterXPT-115.exe",
-  "size": 25107456,
-  "sha256": "16cce87a298f9333584c17ea6bee82061a444096ec793dc6d2ccd8a41efd5940",
-  "notes": "Add by photo reads blurred labels better: it finds the label (next to a QR code or barcode), sharpens and enhances it, and reads Code 128 barcodes itself."
+  "build": 116,
+  "file": "xpt/GamepadMasterXPT-116.exe",
+  "size": 25180672,
+  "sha256": "c7c9daf2444ec44189b1f0e8ca0558535b7324e2d9bc7ea30f6df01464f2e68f",
+  "notes": "New sign-in screen: the standard Sign in with Google button and a HuyGamer look, with the shop and community links."
 }

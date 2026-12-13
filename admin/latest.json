@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 115,
-  "file": "admin/GamepadMasterExclusive-115.exe",
-  "size": 25103360,
-  "sha256": "b346baeb414e96740f80fbb5eed5a32653bae0252e64b5c293d09f02684e267e",
-  "notes": "Add by photo reads blurred labels better: it finds the label (next to a QR code or barcode), sharpens and enhances it, and reads Code 128 barcodes itself."
+  "build": 116,
+  "file": "admin/GamepadMasterExclusive-116.exe",
+  "size": 25175552,
+  "sha256": "ace3c43ffc0b2389e0bd269d638206b0821eb4d6c082748a94b52dd985b25dd5",
+  "notes": "New sign-in screen: the standard Sign in with Google button and a HuyGamer look, with the shop and community links."
 }
