@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 121,
-  "file": "xpt/GamepadMasterXPT-121.exe",
-  "size": 25238016,
-  "sha256": "6d7e437338f7d9057ef72125a16115b48cf563edb8cfcd313e9944f5240d55ac",
-  "notes": "Apex 5 / 6: the extra buttons are M1-M6, and buttons can be set to send M1-M6. Macros fold to one line for an easier list, and Delete sits at the top of each macro in red."
+  "build": 122,
+  "file": "xpt/GamepadMasterXPT-122.exe",
+  "size": 25331712,
+  "sha256": "214d2f3b9e87da590f06b5d4abcbba7671a6a88ab9d35aaf3269446f312bf9e0",
+  "notes": "Warranty and sold date in My controllers, warranty extension, loyalty points, shop channel menu, Collection Hall podium and sorting, Native Haptics automatic setup."
 }
