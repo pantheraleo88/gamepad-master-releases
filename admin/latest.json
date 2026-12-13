@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 119,
-  "file": "admin/GamepadMasterExclusive-119.exe",
-  "size": 25222144,
-  "sha256": "5954ae149fa06eef57047d63438a6f81224650f0290fd2a6489fa0f1d7eea1c4",
-  "notes": "Stability: if the app ever closes on its own, the cause is now written to its log so a bug report can show what went wrong."
+  "build": 120,
+  "file": "admin/GamepadMasterExclusive-120.exe",
+  "size": 25222656,
+  "sha256": "7de4f1c48655110519f18101137e76e3bd0ecd2f28aff196a11558d4bdde99b7",
+  "notes": "Fixes macro recording: pressing Apply while recording now keeps what you recorded (it used to save an empty macro). Also writes the cause to the log if the app ever closes on its own."
 }
