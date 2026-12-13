@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 123,
-  "file": "admin/GamepadMasterExclusive-123.exe",
-  "size": 25326592,
-  "sha256": "8fabcf89cb76da1fc7bd7ca0b0b34e60f26b540a2fb874a2bced40c423d0b896",
-  "notes": "Profile switching from the app on the Vader 5 Pro; a note under the profile picker on controllers that switch on the controller."
+  "build": 124,
+  "file": "admin/GamepadMasterExclusive-124.exe",
+  "size": 25329152,
+  "sha256": "94dc654d6f7e4d50f21b813a0b520fb803c2f42a88d19358929f876259350075",
+  "notes": "Check now for app updates in Help and Settings, no restart needed."
 }

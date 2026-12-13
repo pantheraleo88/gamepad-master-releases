@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 123,
-  "file": "xpt/GamepadMasterXPT-123.exe",
-  "size": 25331712,
-  "sha256": "0c6169e87383ef4dda65fc40ff6d360f67ace7d5a5db91a9859e27f6040d4fbb",
-  "notes": "Profile switching from the app on the Vader 5 Pro; a note under the profile picker on controllers that switch on the controller."
+  "build": 124,
+  "file": "xpt/GamepadMasterXPT-124.exe",
+  "size": 25332736,
+  "sha256": "b62421568ab6a2049d3b9f10c8ba377bc1c9dd714da9729f4f9fd1a1a5bfcb06",
+  "notes": "Check now for app updates in Help and Settings, no restart needed."
 }
