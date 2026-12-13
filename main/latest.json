@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 118,
-  "file": "main/GamepadMaster-118.exe",
-  "size": 25201664,
-  "sha256": "c47410e7c734a8052e33ff079c3a1560cecc7032bf0987ff733945e3eba387ad",
-  "notes": "Fixes two controllers showing as the same Flydigi model (a controller in Xbox mode could take another Flydigi controller's name and settings)."
+  "build": 119,
+  "file": "main/GamepadMaster-119.exe",
+  "size": 25208832,
+  "sha256": "0d1e5a080aeaa9e89503cb237244e67412752457d791fcc80485d890a566fded",
+  "notes": "Stability: if the app ever closes on its own, the cause is now written to its log so a bug report can show what went wrong."
 }
