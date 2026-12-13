@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 117,
-  "file": "xpt/GamepadMasterXPT-117.exe",
+  "build": 118,
+  "file": "xpt/GamepadMasterXPT-118.exe",
   "size": 25221120,
-  "sha256": "4e6af3a3e2db426478a16ca49270bf1223615ac80c9df9be8c52e13f94f530b0",
-  "notes": "Profile: set your name (saved to your account) and a picture (kept on this PC). The app opens maximized and in Vietnamese, and the close button can minimize it to the system tray."
+  "sha256": "37a1b0bf28aebe16b68b4e8120aceddb5801665d6056190eed2d8f31e85d2869",
+  "notes": "Fixes two controllers showing as the same Flydigi model (a controller in Xbox mode could take another Flydigi controller's name and settings)."
 }

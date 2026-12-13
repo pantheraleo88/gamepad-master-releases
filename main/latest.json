@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 117,
-  "file": "main/GamepadMaster-117.exe",
+  "build": 118,
+  "file": "main/GamepadMaster-118.exe",
   "size": 25201664,
-  "sha256": "566281c59a6caf85be10f697e3094f9a9c4b26a6d71c779f32ff58a8371701da",
-  "notes": "Profile: set your name (saved to your account) and a picture (kept on this PC). The app opens maximized and in Vietnamese, and the close button can minimize it to the system tray."
+  "sha256": "c47410e7c734a8052e33ff079c3a1560cecc7032bf0987ff733945e3eba387ad",
+  "notes": "Fixes two controllers showing as the same Flydigi model (a controller in Xbox mode could take another Flydigi controller's name and settings)."
 }
