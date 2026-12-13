@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 122,
-  "file": "main/GamepadMaster-122.exe",
-  "size": 25311232,
-  "sha256": "e5f301ae26a671157093cdf5390bf7b90e9bbaa20450edd6861d93bb0c2ebf39",
-  "notes": "Warranty and sold date in My controllers, warranty extension, loyalty points, shop channel menu, Collection Hall podium and sorting, Native Haptics automatic setup."
+  "build": 123,
+  "file": "main/GamepadMaster-123.exe",
+  "size": 25311744,
+  "sha256": "2cf1d66877360016eb7fc3c064c7de3b082aba42e3b9fdd8e3d3f2da93ebe396",
+  "notes": "Profile switching from the app on the Vader 5 Pro; a note under the profile picker on controllers that switch on the controller."
 }

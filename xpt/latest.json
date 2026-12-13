@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 122,
-  "file": "xpt/GamepadMasterXPT-122.exe",
+  "build": 123,
+  "file": "xpt/GamepadMasterXPT-123.exe",
   "size": 25331712,
-  "sha256": "214d2f3b9e87da590f06b5d4abcbba7671a6a88ab9d35aaf3269446f312bf9e0",
-  "notes": "Warranty and sold date in My controllers, warranty extension, loyalty points, shop channel menu, Collection Hall podium and sorting, Native Haptics automatic setup."
+  "sha256": "0c6169e87383ef4dda65fc40ff6d360f67ace7d5a5db91a9859e27f6040d4fbb",
+  "notes": "Profile switching from the app on the Vader 5 Pro; a note under the profile picker on controllers that switch on the controller."
 }
