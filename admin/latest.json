@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 131,
-  "file": "admin/GamepadMasterExclusive-131.exe",
-  "size": 25606656,
-  "sha256": "5cb47f81d82bb5093327dcf94076e5f2a9444ca3a3fc24ebf87f0e3d0cd4abfa",
-  "notes": "Fixes: shortened Vietnamese text no longer ends in \"??\", unreadable profile names fall back to normal names, clearer connect screens for PlayStation, BEITONG, 8BitDo and Mojhon, and Gamepad Quest layout and input fixes."
+  "build": 132,
+  "file": "admin/GamepadMasterExclusive-132.exe",
+  "size": 25633792,
+  "sha256": "91235907a48445b6a32d86cc297037a68fc426b4da063c69711f2b91ea444c07",
+  "notes": "Native haptics setup: works when GitHub limits requests, installs the right VIIPER file, doesn't reinstall HidHide when it's only off, and reminds you to restart Windows after installing HidHide."
 }
