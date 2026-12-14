@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 132,
-  "file": "admin/GamepadMasterExclusive-132.exe",
-  "size": 25633792,
-  "sha256": "91235907a48445b6a32d86cc297037a68fc426b4da063c69711f2b91ea444c07",
-  "notes": "Native haptics setup: works when GitHub limits requests, installs the right VIIPER file, doesn't reinstall HidHide when it's only off, and reminds you to restart Windows after installing HidHide."
+  "build": 133,
+  "file": "admin/GamepadMasterExclusive-133.exe",
+  "size": 25677312,
+  "sha256": "747764c7a03e12dac7e94c2f78ef1de0ad3b7afc40f508463814c8b2832ad798",
+  "notes": "Button Blitz now plays to its own music: notes land on the beat, lanes are split between the left and right hand, and a timing bar shows how early or late each press is. Download/Restart now sits next to Check for updates."
 }

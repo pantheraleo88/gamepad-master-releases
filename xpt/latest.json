@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 132,
-  "file": "xpt/GamepadMasterXPT-132.exe",
-  "size": 25638400,
-  "sha256": "7848b155fe5656dc22419027baf04769818cbcdc8c91a3c22d99782c07c519c0",
-  "notes": "Native haptics setup: works when GitHub limits requests, installs the right VIIPER file, doesn't reinstall HidHide when it's only off, and reminds you to restart Windows after installing HidHide."
+  "build": 133,
+  "file": "xpt/GamepadMasterXPT-133.exe",
+  "size": 25681920,
+  "sha256": "a30824a4faf0bdabfe86921578286ec440c0838117b3c59f8bd5fda31375afb1",
+  "notes": "Button Blitz now plays to its own music: notes land on the beat, lanes are split between the left and right hand, and a timing bar shows how early or late each press is. Download/Restart now sits next to Check for updates."
 }
