@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 127,
-  "file": "admin/GamepadMasterExclusive-127.exe",
-  "size": 25437696,
-  "sha256": "6786207de53d909c6b74bb4c5e45037335a6cbfbf4c162b9e7611ea23b052e0e",
-  "notes": "Version update; the Exclusive splash is unchanged."
+  "build": 128,
+  "file": "admin/GamepadMasterExclusive-128.exe",
+  "size": 25511424,
+  "sha256": "c0f6dacb61991333de80d1ad50a7a1650acda6d3fe7573105f01cd27c526b022",
+  "notes": "New Gamepad Quest page: lobby with daily quests, and the Button Blitz minigame that checks your buttons, timing and reaction while you play."
 }
