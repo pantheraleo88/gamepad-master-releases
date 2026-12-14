@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 129,
-  "file": "main/GamepadMaster-129.exe",
-  "size": 25583616,
-  "sha256": "213cf857a70c71a4ae147693d5f9999f67714eff8eb815d127f3ad67333716b3",
-  "notes": "Gamepad Quest now uses a retro arcade font (Bungee) for its titles, numbers and buttons."
+  "build": 130,
+  "file": "main/GamepadMaster-130.exe",
+  "size": 25584128,
+  "sha256": "3077f2a771218d3ce6e9ed595b7a612a14b1ced2c810fc4b4f29db89ab15a8c2",
+  "notes": "Controllers that Windows reports as wired now show as \"Wired / receiver\", since many 2.4G receivers report the same."
 }
