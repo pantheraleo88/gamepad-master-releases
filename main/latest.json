@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 126,
-  "file": "main/GamepadMaster-126.exe",
-  "size": 25359872,
-  "sha256": "e4aa729cb259b957730503a857d1d48beecec692c9176c540cb2015f32b1eaf5",
-  "notes": "New 'looking for a controller' screen, accent colour circles with a custom colour, GameSir page waits for a controller, PC mode above 500 Hz (up to 16000 Hz)."
+  "build": 127,
+  "file": "main/GamepadMaster-127.exe",
+  "size": 25430528,
+  "sha256": "fb691d6111184e833245100016e94e0bc1fc90d7d655ca4d6a1c3717ab005803",
+  "notes": "New splash screen modelled on the HuyGamer channel intro."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 126,
-  "file": "xpt/GamepadMasterXPT-126.exe",
-  "size": 25375232,
-  "sha256": "e6504d9b1e06bf3a00bd402ed5c639d7f1203cdff230f45bb6ff61acfe6e0d7b",
-  "notes": "New 'looking for a controller' screen, accent colour circles with a custom colour, GameSir page waits for a controller, PC mode above 500 Hz (up to 16000 Hz)."
+  "build": 127,
+  "file": "xpt/GamepadMasterXPT-127.exe",
+  "size": 25442304,
+  "sha256": "998ffd9fde2154bc1257d18434b9b43620a22db2155a2d195f9ce862ba467eaf",
+  "notes": "Version update; the XPT splash is unchanged."
 }
