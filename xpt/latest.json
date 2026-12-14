@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 128,
-  "file": "xpt/GamepadMasterXPT-128.exe",
-  "size": 25515520,
-  "sha256": "240a5a3ee90a5a46ce46bba2fe091da67706d510f9b30cbabc7d619e9df88132",
-  "notes": "New Gamepad Quest page: lobby with daily quests, and the Button Blitz minigame that checks your buttons, timing and reaction while you play."
+  "build": 129,
+  "file": "xpt/GamepadMasterXPT-129.exe",
+  "size": 25597952,
+  "sha256": "8422f54bffc2cb9653a99b23ab1f1f7d34b8bff8c9b4226507f89c443b334c3e",
+  "notes": "Gamepad Quest now uses a retro arcade font (Bungee) for its titles, numbers and buttons."
 }
