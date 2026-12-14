@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 89,
-  "file": "knbt/GamepadMasterKNBT-89.exe",
-  "size": 24033280,
-  "sha256": "096f1e1b878b90a3b7f0acb772fb29a94177d77228946d66084f8e0a19fee26e",
-  "notes": "My macros, Copy to another Flydigi, delete confirmation, and special-edition controller themes."
+  "build": 133,
+  "file": "knbt/GamepadMasterKNBT-133.exe",
+  "size": 25728512,
+  "sha256": "354fb7200eb4c4305ca8ccb127edf4f76bcb81fa990c24c58e16e7120ba714b7",
+  "notes": "Gamepad Quest with Button Blitz on its own music, the retro look and the timing bar; haptics setup fixes; regression fixes; the update buttons sit together. Everything since build 89."
 }
