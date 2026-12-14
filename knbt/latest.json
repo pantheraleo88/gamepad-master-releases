@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 134,
-  "file": "knbt/GamepadMasterKNBT-134.exe",
-  "size": 25740288,
-  "sha256": "5d583b65732349c9d2d80b5ad5724a6183ee40fb8153e4c736e2d64cb9c3db8b",
-  "notes": "Button Blitz: every connected controller can play, and a correct press no longer shows as missed or breaks the combo."
+  "build": 135,
+  "file": "knbt/GamepadMasterKNBT-135.exe",
+  "size": 25845760,
+  "sha256": "9f6f4e886ffaa2f9d3d36b70803f2cbf16dcb0206691625afb386d9e6b4ae0ca",
+  "notes": "Gamepad Quest: three new games \u2014 Stick Orbit (stick roundness, reach and drift), Trigger Fishing (trigger travel, dead zone, jumps) and Rumble Beat (each rumble motor). Results fill a Controller check-up panel in the lobby."
 }

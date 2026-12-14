@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 134,
-  "file": "xpt/GamepadMasterXPT-134.exe",
-  "size": 25694208,
-  "sha256": "935ec011d9150f7bcd67f2377f34e807519f1b99892c88ead5c4693b5318b012",
-  "notes": "Button Blitz: every connected controller can play, and a correct press no longer shows as missed or breaks the combo."
+  "build": 135,
+  "file": "xpt/GamepadMasterXPT-135.exe",
+  "size": 25798656,
+  "sha256": "6260760a542e73477c3f327a257e65f1e9edcbff109610ab237888c42f36c30f",
+  "notes": "Gamepad Quest: three new games \u2014 Stick Orbit (stick roundness, reach and drift), Trigger Fishing (trigger travel, dead zone, jumps) and Rumble Beat (each rumble motor). Results fill a Controller check-up panel in the lobby."
 }
