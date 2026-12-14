@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 133,
-  "file": "admin/GamepadMasterExclusive-133.exe",
-  "size": 25677312,
-  "sha256": "747764c7a03e12dac7e94c2f78ef1de0ad3b7afc40f508463814c8b2832ad798",
-  "notes": "Button Blitz now plays to its own music: notes land on the beat, lanes are split between the left and right hand, and a timing bar shows how early or late each press is. Download/Restart now sits next to Check for updates."
+  "build": 134,
+  "file": "admin/GamepadMasterExclusive-134.exe",
+  "size": 25689600,
+  "sha256": "331b50033c0923c691286a0ee5b9541a8a27efd22633bc4bfacb7907e6dba850",
+  "notes": "Button Blitz: every connected controller can play, and a correct press no longer shows as missed or breaks the combo."
 }
