@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 130,
-  "file": "xpt/GamepadMasterXPT-130.exe",
-  "size": 25598464,
-  "sha256": "1eb44c61f52d671a6579c4f9946459e1ab8b408371d5f0f6b6818e8833546465",
-  "notes": "Controllers that Windows reports as wired now show as \"Wired / receiver\", since many 2.4G receivers report the same."
+  "build": 131,
+  "file": "xpt/GamepadMasterXPT-131.exe",
+  "size": 25609728,
+  "sha256": "1b1cee31c23284a24db8353b6e9d9e78ffae4425c6f73f06654716b0984a512d",
+  "notes": "Fixes: shortened Vietnamese text no longer ends in \"??\", unreadable profile names fall back to normal names, clearer connect screens for PlayStation, BEITONG, 8BitDo and Mojhon, and Gamepad Quest layout and input fixes."
 }

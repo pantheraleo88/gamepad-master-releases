@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 130,
-  "file": "main/GamepadMaster-130.exe",
-  "size": 25584128,
-  "sha256": "3077f2a771218d3ce6e9ed595b7a612a14b1ced2c810fc4b4f29db89ab15a8c2",
-  "notes": "Controllers that Windows reports as wired now show as \"Wired / receiver\", since many 2.4G receivers report the same."
+  "build": 131,
+  "file": "main/GamepadMaster-131.exe",
+  "size": 25596416,
+  "sha256": "510a87ca7b18d3e72e775db2c872ff77b455d974100a7aac70195f4c4616bc4b",
+  "notes": "Fixes: shortened Vietnamese text no longer ends in \"??\", unreadable profile names fall back to normal names, clearer connect screens for PlayStation, BEITONG, 8BitDo and Mojhon, and Gamepad Quest layout and input fixes."
 }
