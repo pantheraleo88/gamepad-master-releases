@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 136,
-  "file": "admin/GamepadMasterExclusive-136.exe",
-  "size": 25921536,
-  "sha256": "945ca197890774630c0e91481f8cfb1b4e7074c51cab116f6efbd3a1d3c01f92",
-  "notes": "Gamepad Quest: Casual and Pro for every game, a briefing that shows exactly how to score, new effects and graphics, and leaderboards (world top 10 and your own best runs). Games pause when a controller disconnects, every connected controller can play, and the HidHide configuration client is no longe"
+  "build": 137,
+  "file": "admin/GamepadMasterExclusive-137.exe",
+  "size": 25932288,
+  "sha256": "a3e1e5cfffda1730ea5eee0f75c4cdfabf2b1fc68fbbfc76ac620234cb00a7a2",
+  "notes": "Button Blitz: fixed correct presses counted as misses (a flash note could take a press meant for another note), and added hold notes: keep the button down until the bar ends for bonus points."
 }

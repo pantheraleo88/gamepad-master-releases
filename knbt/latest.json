@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 136,
-  "file": "knbt/GamepadMasterKNBT-136.exe",
-  "size": 25972224,
-  "sha256": "3e17d744fd95364d591cd866c08830ab465d3ab431f31af5b94e0b7b457aa3d4",
-  "notes": "Gamepad Quest: Casual and Pro for every game, a briefing that shows exactly how to score, new effects and graphics, and leaderboards (world top 10 and your own best runs). Games pause when a controller disconnects, every connected controller can play, and the HidHide configuration client is no longe"
+  "build": 137,
+  "file": "knbt/GamepadMasterKNBT-137.exe",
+  "size": 25984000,
+  "sha256": "6c702620d05da73c21d40170060e544ccc8a6467ce07357054ea725113da97f2",
+  "notes": "Button Blitz: fixed correct presses counted as misses (a flash note could take a press meant for another note), and added hold notes: keep the button down until the bar ends for bonus points."
 }
