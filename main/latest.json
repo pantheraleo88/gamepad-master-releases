@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 141,
-  "file": "main/GamepadMaster-141.exe",
-  "size": 26025984,
-  "sha256": "2bf39629289170a8e4240029b4e8410087b0556153cf3335960b66d45987bf58",
-  "notes": "Gamepad Quest anti-cheat: world leaderboard scores are checked by the server; the Quest save file is protected."
+  "build": 142,
+  "file": "main/GamepadMaster-142.exe",
+  "size": 26041344,
+  "sha256": "757bfe60eae84f29b765d16b5650105979e740f78b38be6ed59d3ec27757b3da",
+  "notes": "New look: the active controller and a grouped menu in the sidebar, a clearer Settings button and panel, and a colourful Gamepad Quest lobby."
 }

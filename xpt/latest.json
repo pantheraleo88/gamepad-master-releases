@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 141,
-  "file": "xpt/GamepadMasterXPT-141.exe",
-  "size": 26038784,
-  "sha256": "a77f2c38d4deba590161de948fbdec5f4ab11123bb92a96da47e06cf9efdb72e",
-  "notes": "Gamepad Quest anti-cheat: world leaderboard scores are checked by the server; the Quest save file is protected."
+  "build": 142,
+  "file": "xpt/GamepadMasterXPT-142.exe",
+  "size": 26050560,
+  "sha256": "9622223279986dc20ea67c92dff3bf26c602f9e29eea43c82e3c5b13ad10db83",
+  "notes": "New look: the active controller and a grouped menu in the sidebar, a clearer Settings button and panel, and a colourful Gamepad Quest lobby."
 }

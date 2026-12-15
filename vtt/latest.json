@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 141,
-  "file": "vtt/GamepadMasterVTT-141.exe",
-  "size": 26051072,
-  "sha256": "3d69dc3448613b62a62ac0f72b7f35cf38cc28eeee8fdc2496f1b6a9c3e571af",
-  "notes": "VTT Edition: Huy Gamer x Tiem vang Hong Van."
+  "build": 142,
+  "file": "vtt/GamepadMasterVTT-142.exe",
+  "size": 26062336,
+  "sha256": "9f5978b39f7799bf919e36cb3f151cd28404d113513e78888d81d128ac7dd826",
+  "notes": "New look: the active controller and a grouped menu in the sidebar, a clearer Settings button and panel, and a colourful Gamepad Quest lobby."
 }
