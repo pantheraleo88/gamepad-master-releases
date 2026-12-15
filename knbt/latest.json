@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 135,
-  "file": "knbt/GamepadMasterKNBT-135.exe",
-  "size": 25845760,
-  "sha256": "9f6f4e886ffaa2f9d3d36b70803f2cbf16dcb0206691625afb386d9e6b4ae0ca",
-  "notes": "Gamepad Quest: three new games \u2014 Stick Orbit (stick roundness, reach and drift), Trigger Fishing (trigger travel, dead zone, jumps) and Rumble Beat (each rumble motor). Results fill a Controller check-up panel in the lobby."
+  "build": 136,
+  "file": "knbt/GamepadMasterKNBT-136.exe",
+  "size": 25972224,
+  "sha256": "3e17d744fd95364d591cd866c08830ab465d3ab431f31af5b94e0b7b457aa3d4",
+  "notes": "Gamepad Quest: Casual and Pro for every game, a briefing that shows exactly how to score, new effects and graphics, and leaderboards (world top 10 and your own best runs). Games pause when a controller disconnects, every connected controller can play, and the HidHide configuration client is no longe"
 }

@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 135,
-  "file": "main/GamepadMaster-135.exe",
-  "size": 25785856,
-  "sha256": "705157b9395ff2775b14d3e41ecdfab14b4e6986e53b701a6ffd18a6f149dc72",
-  "notes": "Gamepad Quest: three new games \u2014 Stick Orbit (stick roundness, reach and drift), Trigger Fishing (trigger travel, dead zone, jumps) and Rumble Beat (each rumble motor). Results fill a Controller check-up panel in the lobby."
+  "build": 136,
+  "file": "main/GamepadMaster-136.exe",
+  "size": 25911296,
+  "sha256": "31ee5dfe9288f9a15e82dc4b405f3b79e1b93bdec0b6f74a4e0cbb11c4064812",
+  "notes": "Gamepad Quest: Casual and Pro for every game, a briefing that shows exactly how to score, new effects and graphics, and leaderboards (world top 10 and your own best runs). Games pause when a controller disconnects, every connected controller can play, and the HidHide configuration client is no longe"
 }

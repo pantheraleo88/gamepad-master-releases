@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 135,
-  "file": "xpt/GamepadMasterXPT-135.exe",
-  "size": 25798656,
-  "sha256": "6260760a542e73477c3f327a257e65f1e9edcbff109610ab237888c42f36c30f",
-  "notes": "Gamepad Quest: three new games \u2014 Stick Orbit (stick roundness, reach and drift), Trigger Fishing (trigger travel, dead zone, jumps) and Rumble Beat (each rumble motor). Results fill a Controller check-up panel in the lobby."
+  "build": 136,
+  "file": "xpt/GamepadMasterXPT-136.exe",
+  "size": 25927168,
+  "sha256": "c89dab39a7549101e1def1e1ff7e133f603a6e5a65a133d21b958e7387ab5d65",
+  "notes": "Gamepad Quest: Casual and Pro for every game, a briefing that shows exactly how to score, new effects and graphics, and leaderboards (world top 10 and your own best runs). Games pause when a controller disconnects, every connected controller can play, and the HidHide configuration client is no longe"
 }
