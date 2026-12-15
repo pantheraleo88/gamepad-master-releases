@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 137,
-  "file": "knbt/GamepadMasterKNBT-137.exe",
-  "size": 25984000,
-  "sha256": "6c702620d05da73c21d40170060e544ccc8a6467ce07357054ea725113da97f2",
-  "notes": "Button Blitz: fixed correct presses counted as misses (a flash note could take a press meant for another note), and added hold notes: keep the button down until the bar ends for bonus points."
+  "build": 138,
+  "file": "knbt/GamepadMasterKNBT-138.exe",
+  "size": 26019328,
+  "sha256": "dd43ed8e6df5c74c005b1f3965f7ac2ae0283746b7a108930644029e18d58dfb",
+  "notes": "Stick Orbit rebuilt: star chains, two orbits with docking zones, twin ships on both sticks (Pro), solar flares, fuel, an asteroid belt and gravity wells (Pro), a new final stasis, and all-new art."
 }

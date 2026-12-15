@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 137,
-  "file": "xpt/GamepadMasterXPT-137.exe",
-  "size": 25936384,
-  "sha256": "f15106292089cf925ad396cef552021eee3df8a744b053a10f4bf22e330883db",
-  "notes": "Button Blitz: fixed correct presses counted as misses (a flash note could take a press meant for another note), and added hold notes: keep the button down until the bar ends for bonus points."
+  "build": 138,
+  "file": "xpt/GamepadMasterXPT-138.exe",
+  "size": 25973760,
+  "sha256": "e544cbb57260f3ef327bc99d7fbeeb83eb9922087e1840dd757681353edcbe8f",
+  "notes": "Stick Orbit rebuilt: star chains, two orbits with docking zones, twin ships on both sticks (Pro), solar flares, fuel, an asteroid belt and gravity wells (Pro), a new final stasis, and all-new art."
 }

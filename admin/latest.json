@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 137,
-  "file": "admin/GamepadMasterExclusive-137.exe",
-  "size": 25932288,
-  "sha256": "a3e1e5cfffda1730ea5eee0f75c4cdfabf2b1fc68fbbfc76ac620234cb00a7a2",
-  "notes": "Button Blitz: fixed correct presses counted as misses (a flash note could take a press meant for another note), and added hold notes: keep the button down until the bar ends for bonus points."
+  "build": 138,
+  "file": "admin/GamepadMasterExclusive-138.exe",
+  "size": 25969152,
+  "sha256": "2aab81c1a7f11ec5d62ff72c9aa91d5eceadbedf51efc7239a18fc28ab91a178",
+  "notes": "Stick Orbit rebuilt: star chains, two orbits with docking zones, twin ships on both sticks (Pro), solar flares, fuel, an asteroid belt and gravity wells (Pro), a new final stasis, and all-new art."
 }
