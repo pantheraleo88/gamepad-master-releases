@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 139,
-  "file": "knbt/GamepadMasterKNBT-139.exe",
-  "size": 26021376,
-  "sha256": "5521c37bbeb36f7a47aec49d6cdfed2a9e292c4347d5d0bb05f430d800f4b4db",
-  "notes": "New title bar: a bigger HuyGamer mark beside an italic GAMEPAD MASTER logo with a yellow byline tag."
+  "build": 140,
+  "file": "knbt/GamepadMasterKNBT-140.exe",
+  "size": 26071040,
+  "sha256": "a75c384b179df7f93a757f499f47b1c6ebe2d3cf6cfeac444c80b47a89c33716",
+  "notes": "Trigger Fishing: all-new art, and Pro now uses both triggers together on every fish."
 }

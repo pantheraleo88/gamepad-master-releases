@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 139,
-  "file": "xpt/GamepadMasterXPT-139.exe",
-  "size": 25974784,
-  "sha256": "d77a7ed27c5e192d32c2c206931ab43aa5b1587c787136864f95f458fff05160",
-  "notes": "New title bar: a bigger HuyGamer mark beside an italic GAMEPAD MASTER logo with a yellow byline tag."
+  "build": 140,
+  "file": "xpt/GamepadMasterXPT-140.exe",
+  "size": 26023424,
+  "sha256": "d44d097edeec45a0c9d35a20e4c285d250d2f3b8b9b4eadadd19e1db8efba075",
+  "notes": "Trigger Fishing: all-new art, and Pro now uses both triggers together on every fish."
 }
