@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 140,
-  "file": "knbt/GamepadMasterKNBT-140.exe",
-  "size": 26071040,
-  "sha256": "a75c384b179df7f93a757f499f47b1c6ebe2d3cf6cfeac444c80b47a89c33716",
-  "notes": "Trigger Fishing: all-new art, and Pro now uses both triggers together on every fish."
+  "build": 141,
+  "file": "knbt/GamepadMasterKNBT-141.exe",
+  "size": 26086400,
+  "sha256": "85cb086491ab413206184363600bf9c0e63ce35c48ea3782bcdb8e2513102a57",
+  "notes": "Gamepad Quest anti-cheat: world leaderboard scores are checked by the server; the Quest save file is protected."
 }

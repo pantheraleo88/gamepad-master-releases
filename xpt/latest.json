@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 140,
-  "file": "xpt/GamepadMasterXPT-140.exe",
-  "size": 26023424,
-  "sha256": "d44d097edeec45a0c9d35a20e4c285d250d2f3b8b9b4eadadd19e1db8efba075",
-  "notes": "Trigger Fishing: all-new art, and Pro now uses both triggers together on every fish."
+  "build": 141,
+  "file": "xpt/GamepadMasterXPT-141.exe",
+  "size": 26038784,
+  "sha256": "a77f2c38d4deba590161de948fbdec5f4ab11123bb92a96da47e06cf9efdb72e",
+  "notes": "Gamepad Quest anti-cheat: world leaderboard scores are checked by the server; the Quest save file is protected."
 }
