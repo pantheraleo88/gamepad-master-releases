@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 142,
-  "file": "main/GamepadMaster-142.exe",
-  "size": 26041344,
-  "sha256": "757bfe60eae84f29b765d16b5650105979e740f78b38be6ed59d3ec27757b3da",
-  "notes": "New look: the active controller and a grouped menu in the sidebar, a clearer Settings button and panel, and a colourful Gamepad Quest lobby."
+  "build": 143,
+  "file": "main/GamepadMaster-143.exe",
+  "size": 26046976,
+  "sha256": "3c544e8b329210b379cdca75f8512ba80641cf162a1797bc427344616deeaf9f",
+  "notes": "Build 143: Button Blitz follows the controller you play with (other connected controllers no longer count as stray presses), ignores repeated button signals, and learns your timing so early or late players get Perfects."
 }
