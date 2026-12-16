@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 150,
-  "file": "xpt/GamepadMasterXPT-150.exe",
+  "build": 151,
+  "file": "xpt/GamepadMasterXPT-151.exe",
   "size": 26110464,
-  "sha256": "61d5a542df15d7b57995cf9616bd5813198d46e85d8c293de749afd1e88a0ae4",
-  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
+  "sha256": "332c56c79eb7951e13345c055ebe5f29d6d26f7b275635aae9090e8f510f3f69",
+  "notes": "Fixes a crash when making the donation QR code."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 150,
-  "file": "vtt/GamepadMasterVTT-150.exe",
+  "build": 151,
+  "file": "vtt/GamepadMasterVTT-151.exe",
   "size": 26121728,
-  "sha256": "30f6e25ad2315acebe6cd7e3076cfd8e97c967a197f62653588081cfab6f77a5",
-  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
+  "sha256": "ef37ffd1e5d522378d877f27f31176a9d03ab0200f3c7eaf15026a01670d5d2d",
+  "notes": "Fixes a crash when making the donation QR code."
 }

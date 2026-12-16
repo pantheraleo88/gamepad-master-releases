@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 150,
-  "file": "knbt/GamepadMasterKNBT-150.exe",
+  "build": 151,
+  "file": "knbt/GamepadMasterKNBT-151.exe",
   "size": 26155520,
-  "sha256": "381f4475c4eb8966cf4a2ae51829cdd15c898d4d939fa0c3ce50871fa2075d40",
-  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
+  "sha256": "67061aba6f7a016a9b83525d6e77580dae7c9527483b7b0d3e8110e9b29f62e7",
+  "notes": "Fixes a crash when making the donation QR code."
 }

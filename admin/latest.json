@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 150,
-  "file": "admin/GamepadMasterExclusive-150.exe",
+  "build": 151,
+  "file": "admin/GamepadMasterExclusive-151.exe",
   "size": 26106368,
-  "sha256": "9d0aa1ce7381863b2596bb472a2bace32192dcd08b30ce9a7e25b58760b4af4a",
-  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
+  "sha256": "e5e5c041603425222d4c61aa05f151fe75ea0f6ca9f64293082bf3142e04b8de",
+  "notes": "Fixes a crash when making the donation QR code."
 }
