@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 147,
-  "file": "xpt/GamepadMasterXPT-147.exe",
-  "size": 26077696,
-  "sha256": "067d8e6cdf17691efa1ed764eaf847c70e5c6bdb45aa99698973671153f60c2b",
-  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
+  "build": 148,
+  "file": "xpt/GamepadMasterXPT-148.exe",
+  "size": 26078208,
+  "sha256": "77d9b69592ebe4dee912266149d3f74395a51c88d342677be45efc4320b0d974",
+  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
 }

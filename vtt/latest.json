@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 147,
-  "file": "vtt/GamepadMasterVTT-147.exe",
-  "size": 26088448,
-  "sha256": "7224ee27f359d7ffe29f227a7609ee752b659bf1482778da54b21b766f899bb3",
-  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
+  "build": 148,
+  "file": "vtt/GamepadMasterVTT-148.exe",
+  "size": 26089984,
+  "sha256": "61f0e7b0bd38fcf7057c687122ea653d09f759786a9f873d3ba703e9905686fd",
+  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
 }

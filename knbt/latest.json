@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 147,
-  "file": "knbt/GamepadMasterKNBT-147.exe",
-  "size": 26124800,
-  "sha256": "7cbcc9fd17a68aaa9e0a0810c02394c7b503531561b812d2f335c5f08f5eccde",
-  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
+  "build": 148,
+  "file": "knbt/GamepadMasterKNBT-148.exe",
+  "size": 26125312,
+  "sha256": "38ff1dff1d82d0827f44d6599ac8424b86d4207e79ab59eb2ec67e43bc5ea5dd",
+  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
 }

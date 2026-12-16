@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 147,
-  "file": "main/GamepadMaster-147.exe",
-  "size": 26066432,
-  "sha256": "9c2f866a2d5bee0b56d20dba0ebfc05617a9bf4b8aafe6554a9cce58d72e5704",
-  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
+  "build": 148,
+  "file": "main/GamepadMaster-148.exe",
+  "size": 26067456,
+  "sha256": "9d137817973923f33860351fd316c9f9ff44ea4fd5a2c40a7d80d607edd468e7",
+  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
 }
