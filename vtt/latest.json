@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 144,
-  "file": "vtt/GamepadMasterVTT-144.exe",
-  "size": 26070016,
-  "sha256": "8033eec19fc99f40fb81a536b4cd58b02ba01238142d692b359d4473d89515b7",
-  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
+  "build": 145,
+  "file": "vtt/GamepadMasterVTT-145.exe",
+  "size": 26068992,
+  "sha256": "2f4a5923cf8a39397b8d7d073bf27880dc41a493f3d40d3dae8a5ec96ca8fd58",
+  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
 }

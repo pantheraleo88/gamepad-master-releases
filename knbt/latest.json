@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 144,
-  "file": "knbt/GamepadMasterKNBT-144.exe",
-  "size": 26107904,
-  "sha256": "b5330cae9b71649da6e480d581f1e26227ba6ce639ca8ff4efe7e1752ddd4128",
-  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
+  "build": 145,
+  "file": "knbt/GamepadMasterKNBT-145.exe",
+  "size": 26106368,
+  "sha256": "fd5473cc549a593cffd9c90287154821f8f1f1c7df99d3e9b2150504a8a275ef",
+  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
 }

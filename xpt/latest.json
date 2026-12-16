@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 144,
-  "file": "xpt/GamepadMasterXPT-144.exe",
-  "size": 26058240,
-  "sha256": "30537494f2a0354e8e80cd03341826e43adc3907235c5184542c04ab64af6c5b",
-  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
+  "build": 145,
+  "file": "xpt/GamepadMasterXPT-145.exe",
+  "size": 26056192,
+  "sha256": "3b2ec7b46069f6d4fdea2c3dca6b7ff17ae7c780d8523750f12c617dac3e1dc1",
+  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
 }

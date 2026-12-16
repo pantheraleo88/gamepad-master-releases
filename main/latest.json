@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 144,
-  "file": "main/GamepadMaster-144.exe",
-  "size": 26049536,
-  "sha256": "2fd518f591fd26970dc1220e62d4aa0dc3e14ded7c2f16ac10d4d3f46bd0dfad",
-  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
+  "build": 145,
+  "file": "main/GamepadMaster-145.exe",
+  "size": 26046976,
+  "sha256": "1850a3e22d8113a4f4226ba75619676391d189f9d0df082141e6cc78fdb347f3",
+  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
 }
