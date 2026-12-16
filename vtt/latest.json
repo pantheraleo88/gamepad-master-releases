@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 149,
-  "file": "vtt/GamepadMasterVTT-149.exe",
-  "size": 26094080,
-  "sha256": "2d731306ed2ba3044ca82f53a582498a1063b914bdaeba2467c0bb7c9e3143cc",
-  "notes": "Build 149: the GameSir G7 Pro settings page finds the controller under more Windows device entries, and logs GameSir devices it can't place."
+  "build": 150,
+  "file": "vtt/GamepadMasterVTT-150.exe",
+  "size": 26121728,
+  "sha256": "30f6e25ad2315acebe6cd7e3076cfd8e97c967a197f62653588081cfab6f77a5",
+  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
 }

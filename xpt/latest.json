@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 149,
-  "file": "xpt/GamepadMasterXPT-149.exe",
-  "size": 26083328,
-  "sha256": "cd0a0f686b6fcf0e3fd548a7533cb3c18d50282926af774b464c66a5fd0195cd",
-  "notes": "Build 149: the GameSir G7 Pro settings page finds the controller under more Windows device entries, and logs GameSir devices it can't place."
+  "build": 150,
+  "file": "xpt/GamepadMasterXPT-150.exe",
+  "size": 26110464,
+  "sha256": "61d5a542df15d7b57995cf9616bd5813198d46e85d8c293de749afd1e88a0ae4",
+  "notes": "Start with Windows (Settings > General); Button Blitz logs each controller's buttons; Support Huy Gamer in the sidebar (main edition)."
 }
