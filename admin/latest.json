@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 148,
-  "file": "admin/GamepadMasterExclusive-148.exe",
-  "size": 26074112,
-  "sha256": "723bfe20141f2631fe877b5a8d262aa2cfdad5cd0040a89b1054715ae77d91ca",
-  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
+  "build": 149,
+  "file": "admin/GamepadMasterExclusive-149.exe",
+  "size": 26078720,
+  "sha256": "f83d9c9bde299b7a6e5b7cf9e34936e70a9872a127bdc732288ace777ccec1ee",
+  "notes": "Build 149: the GameSir G7 Pro settings page finds the controller under more Windows device entries, and logs GameSir devices it can't place."
 }

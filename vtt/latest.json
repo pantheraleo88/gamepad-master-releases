@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 148,
-  "file": "vtt/GamepadMasterVTT-148.exe",
-  "size": 26089984,
-  "sha256": "61f0e7b0bd38fcf7057c687122ea653d09f759786a9f873d3ba703e9905686fd",
-  "notes": "Build 148: Button Blitz counts every connected controller's hits again (with two controllers connected, presses from one could go unscored)."
+  "build": 149,
+  "file": "vtt/GamepadMasterVTT-149.exe",
+  "size": 26094080,
+  "sha256": "2d731306ed2ba3044ca82f53a582498a1063b914bdaeba2467c0bb7c9e3143cc",
+  "notes": "Build 149: the GameSir G7 Pro settings page finds the controller under more Windows device entries, and logs GameSir devices it can't place."
 }
