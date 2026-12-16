@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 146,
-  "file": "knbt/GamepadMasterKNBT-146.exe",
-  "size": 26110976,
-  "sha256": "98f0cdde2f8f590eda79caf37cc989a6ea123fe586924e0574132f0e8c5bb727",
-  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
+  "build": 147,
+  "file": "knbt/GamepadMasterKNBT-147.exe",
+  "size": 26124800,
+  "sha256": "7cbcc9fd17a68aaa9e0a0810c02394c7b503531561b812d2f335c5f08f5eccde",
+  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
 }

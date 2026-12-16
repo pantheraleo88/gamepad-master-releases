@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 146,
-  "file": "vtt/GamepadMasterVTT-146.exe",
-  "size": 26073600,
-  "sha256": "b2b16e07d6387818d75c0a0ceeb8eecf36492b74dc5c1f71eb138572ece741a5",
-  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
+  "build": 147,
+  "file": "vtt/GamepadMasterVTT-147.exe",
+  "size": 26088448,
+  "sha256": "7224ee27f359d7ffe29f227a7609ee752b659bf1482778da54b21b766f899bb3",
+  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
 }

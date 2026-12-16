@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 146,
-  "file": "admin/GamepadMasterExclusive-146.exe",
-  "size": 26057728,
-  "sha256": "a527adcf169db0133ecd4b14e0d6959480d08441a0bcdaa45c5d7c221c8c8b12",
-  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
+  "build": 147,
+  "file": "admin/GamepadMasterExclusive-147.exe",
+  "size": 26073088,
+  "sha256": "318abd82fdcc96e599420f82bca800720ee65abcae9c495ce1580c737a0ef2df",
+  "notes": "Build 147: fixes a rare update-check freeze, protects saved profiles against failed writes, remembers Reduce motion, and fits small windows (Quest menu, game briefings, minimum window size)."
 }
