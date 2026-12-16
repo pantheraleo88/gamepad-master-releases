@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 145,
-  "file": "xpt/GamepadMasterXPT-145.exe",
-  "size": 26056192,
-  "sha256": "3b2ec7b46069f6d4fdea2c3dca6b7ff17ae7c780d8523750f12c617dac3e1dc1",
-  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
+  "build": 146,
+  "file": "xpt/GamepadMasterXPT-146.exe",
+  "size": 26062336,
+  "sha256": "386ab5e6861e6db6e648b9d99e2606c07a9970d393309d4c85e8cb2fcb185aaa",
+  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
 }

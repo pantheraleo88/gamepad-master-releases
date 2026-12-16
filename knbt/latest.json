@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 145,
-  "file": "knbt/GamepadMasterKNBT-145.exe",
-  "size": 26106368,
-  "sha256": "fd5473cc549a593cffd9c90287154821f8f1f1c7df99d3e9b2150504a8a275ef",
-  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
+  "build": 146,
+  "file": "knbt/GamepadMasterKNBT-146.exe",
+  "size": 26110976,
+  "sha256": "98f0cdde2f8f590eda79caf37cc989a6ea123fe586924e0574132f0e8c5bb727",
+  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
 }

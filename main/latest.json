@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 145,
-  "file": "main/GamepadMaster-145.exe",
-  "size": 26046976,
-  "sha256": "1850a3e22d8113a4f4226ba75619676391d189f9d0df082141e6cc78fdb347f3",
-  "notes": "Build 145: back to the build 143 design (separate Help and Settings buttons, original fonts and colours). Includes the Button Blitz fixes from 143."
+  "build": 146,
+  "file": "main/GamepadMaster-146.exe",
+  "size": 26052608,
+  "sha256": "90eedae6d7605a66699a5b9693a80fc22480c856dc4b694a7f7e4a542016e0f5",
+  "notes": "Build 146: all settings on one page, the Gamepad Quest menu works with D-pad up/down and the left stick, and the game cards show the real game art."
 }
