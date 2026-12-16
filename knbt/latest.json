@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 143,
-  "file": "knbt/GamepadMasterKNBT-143.exe",
-  "size": 26106368,
-  "sha256": "38865fce1683078e958b960b836e1dbeff33ea5c0dd5866a8b248eaaa7ed6f85",
-  "notes": "Build 143: Button Blitz follows the controller you play with (other connected controllers no longer count as stray presses), ignores repeated button signals, and learns your timing so early or late players get Perfects."
+  "build": 144,
+  "file": "knbt/GamepadMasterKNBT-144.exe",
+  "size": 26107904,
+  "sha256": "b5330cae9b71649da6e480d581f1e26227ba6ce639ca8ff4efe7e1752ddd4128",
+  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
 }

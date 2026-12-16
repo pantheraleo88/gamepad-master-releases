@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 143,
-  "file": "main/GamepadMaster-143.exe",
-  "size": 26046976,
-  "sha256": "3c544e8b329210b379cdca75f8512ba80641cf162a1797bc427344616deeaf9f",
-  "notes": "Build 143: Button Blitz follows the controller you play with (other connected controllers no longer count as stray presses), ignores repeated button signals, and learns your timing so early or late players get Perfects."
+  "build": 144,
+  "file": "main/GamepadMaster-144.exe",
+  "size": 26049536,
+  "sha256": "2fd518f591fd26970dc1220e62d4aa0dc3e14ded7c2f16ac10d4d3f46bd0dfad",
+  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
 }

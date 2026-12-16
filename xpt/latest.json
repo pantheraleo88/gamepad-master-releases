@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 143,
-  "file": "xpt/GamepadMasterXPT-143.exe",
-  "size": 26056192,
-  "sha256": "6e4845ceb0d753d285d8dbfcd775972eeb7ef285e885660e0f43436ebb81df87",
-  "notes": "Build 143: Button Blitz follows the controller you play with (other connected controllers no longer count as stray presses), ignores repeated button signals, and learns your timing so early or late players get Perfects."
+  "build": 144,
+  "file": "xpt/GamepadMasterXPT-144.exe",
+  "size": 26058240,
+  "sha256": "30537494f2a0354e8e80cd03341826e43adc3907235c5184542c04ab64af6c5b",
+  "notes": "Build 144: retro headings across the app (the Gamepad Quest font), colourful Quest titles, one Menu for settings, help and about, and a colour for each page."
 }
