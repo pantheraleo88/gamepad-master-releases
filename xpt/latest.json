@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 152,
-  "file": "xpt/GamepadMasterXPT-152.exe",
-  "size": 26110976,
-  "sha256": "d7e3797980d6c78e2a6c37e010b992352b813a08f367dbcd11aa65eebcdbcbc6",
-  "notes": "Button Blitz learns timing for each controller separately (fixes the Vader 5 Pro missing every note when another controller was used before)."
+  "build": 153,
+  "file": "xpt/GamepadMasterXPT-153.exe",
+  "size": 26321408,
+  "sha256": "6ae2983202301284bcdb17dad119d57a2f609cc1bf5c55e46fe3fc0dabc19f0d",
+  "notes": "Fixes and improvements."
 }

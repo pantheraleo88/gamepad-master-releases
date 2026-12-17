@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 152,
-  "file": "main/GamepadMaster-152.exe",
-  "size": 26137088,
-  "sha256": "0cbc28b948656fc3e30202b840872983d3f10e4ab516d0ab9ee0486e4a5e7303",
-  "notes": "Button Blitz learns timing for each controller separately (fixes the Vader 5 Pro missing every note when another controller was used before)."
+  "build": 153,
+  "file": "main/GamepadMaster-153.exe",
+  "size": 26309120,
+  "sha256": "a489d59ccd3438179c192bb5542caa1e50a0cfe159d60fc1da6f6a890d0d59d3",
+  "notes": "The Donate page: support Huy on stream, or support the app for extra warranty on a registered controller."
 }
