@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 155,
-  "file": "admin/GamepadMasterExclusive-155.exe",
-  "size": 29156352,
-  "sha256": "5f914950fa8e76d274e2fecd3137b97199403837a3a56ecf386b100bfeff1651",
-  "notes": "Duck race: entries with no time limit or any number of minutes, 1 duck per donation or by amount, entries from Excel or CSV, a live top 5 on stage, and race times up to 10 minutes on a longer river."
+  "build": 156,
+  "file": "admin/GamepadMasterExclusive-156.exe",
+  "size": 28941312,
+  "sha256": "bdf38f22b9a8f7963f9c512e00f76b59527e5332d7f50418f5e8c6d8f893b754",
+  "notes": "Stream minigames: the boss fight and the spin wheel are one game; the final blow spins Huy's challenge. Button Blitz: a button check (in the briefing, or offered after a run with no hits) for controllers whose buttons arrive as other buttons, such as a remap in the controller's own profile."
 }

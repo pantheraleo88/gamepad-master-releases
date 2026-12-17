@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 155,
-  "file": "knbt/GamepadMasterKNBT-155.exe",
-  "size": 26450944,
-  "sha256": "35e8e0614e7875a6ba2b40260b556ca94f18eb1480a4183f79d0af7245ac408f",
-  "notes": "Small fixes."
+  "build": 156,
+  "file": "knbt/GamepadMasterKNBT-156.exe",
+  "size": 26467840,
+  "sha256": "1dbd2f5bab60ee9aebd84434504accd02ff4d568b8569b8f46d14e9ce9721532",
+  "notes": "Button Blitz: a button check (in the briefing, or offered after a run with no hits) for controllers whose buttons arrive as other buttons, such as a remap in the controller's own profile."
 }

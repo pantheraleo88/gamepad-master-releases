@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 155,
-  "file": "vtt/GamepadMasterVTT-155.exe",
-  "size": 26419712,
-  "sha256": "43fc682dccff51d88a3e07e06e57cda4957e3bb14ab827d6734e908ab66e647d",
-  "notes": "Small fixes."
+  "build": 156,
+  "file": "vtt/GamepadMasterVTT-156.exe",
+  "size": 26435072,
+  "sha256": "f1a9a455af1012970f3b68fbd79e2a430a515ecdc792066adea8e7ecb485136f",
+  "notes": "Button Blitz: a button check (in the briefing, or offered after a run with no hits) for controllers whose buttons arrive as other buttons, such as a remap in the controller's own profile."
 }
