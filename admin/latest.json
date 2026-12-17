@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 153,
-  "file": "admin/GamepadMasterExclusive-153.exe",
-  "size": 26317312,
-  "sha256": "e9313d566d367c4643af096b214da3139b6d850ce183e992df4d50e27dc104ea",
-  "notes": "Stream minigames: duck race, boss fight and spin wheel driven by donations, with an OBS overlay."
+  "build": 154,
+  "file": "admin/GamepadMasterExclusive-154.exe",
+  "size": 29111296,
+  "sha256": "1b97a27bbeb588ebcfdc1a8a97c588028cad96a8f194b682350881a33ca8f9eb",
+  "notes": "Stream minigames now run inside the app, with a stage window for OBS (scene or green screen) and new art. New games: Rumble Huy and Chaos Blitz."
 }

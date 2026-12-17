@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 153,
-  "file": "main/GamepadMaster-153.exe",
-  "size": 26309120,
-  "sha256": "a489d59ccd3438179c192bb5542caa1e50a0cfe159d60fc1da6f6a890d0d59d3",
-  "notes": "The Donate page: support Huy on stream, or support the app for extra warranty on a registered controller."
+  "build": 154,
+  "file": "main/GamepadMaster-154.exe",
+  "size": 26351616,
+  "sha256": "8be33a0fd75c2ec399f8f7e3fea5f89f0af2423b0e1b684e3b2a2384f11b666a",
+  "notes": "Small fixes."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 153,
-  "file": "vtt/GamepadMasterVTT-153.exe",
-  "size": 26333696,
-  "sha256": "d60bbe66a6e65e138504ba384baa000bf733deb6e7479c9cb2159e518c4fee97",
-  "notes": "Fixes and improvements."
+  "build": 154,
+  "file": "vtt/GamepadMasterVTT-154.exe",
+  "size": 26376192,
+  "sha256": "58e88043bedfb9786748cb16d63e90e10ad9bad1ffd0532dec3e13dd873683af",
+  "notes": "Small fixes."
 }
