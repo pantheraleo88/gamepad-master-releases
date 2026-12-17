@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 154,
-  "file": "knbt/GamepadMasterKNBT-154.exe",
-  "size": 26408448,
-  "sha256": "f05518872d9f9254cfc481b5b17505d8cdbdbe5e64c90dd50803e64027c63b52",
+  "build": 155,
+  "file": "knbt/GamepadMasterKNBT-155.exe",
+  "size": 26450944,
+  "sha256": "35e8e0614e7875a6ba2b40260b556ca94f18eb1480a4183f79d0af7245ac408f",
   "notes": "Small fixes."
 }

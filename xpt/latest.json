@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 154,
-  "file": "xpt/GamepadMasterXPT-154.exe",
-  "size": 26365440,
-  "sha256": "7bb8b0ffd3b5a207535a8d73ed64b6356828fb419b4cb47633bc568a7eb75fb3",
+  "build": 155,
+  "file": "xpt/GamepadMasterXPT-155.exe",
+  "size": 26407936,
+  "sha256": "7a889f372222f5021583a1483a39980a48de54f4f41c910ad936ee71e0d63b3a",
   "notes": "Small fixes."
 }
