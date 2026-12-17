@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 151,
-  "file": "knbt/GamepadMasterKNBT-151.exe",
-  "size": 26155520,
-  "sha256": "67061aba6f7a016a9b83525d6e77580dae7c9527483b7b0d3e8110e9b29f62e7",
-  "notes": "Fixes a crash when making the donation QR code."
+  "build": 152,
+  "file": "knbt/GamepadMasterKNBT-152.exe",
+  "size": 26157056,
+  "sha256": "fd5d1d00136a5c3a032ae9a8ff00b958b2ad0966719840b10f1a80db77011c3a",
+  "notes": "Button Blitz learns timing for each controller separately (fixes the Vader 5 Pro missing every note when another controller was used before)."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 151,
-  "file": "main/GamepadMaster-151.exe",
-  "size": 26136064,
-  "sha256": "8ed66a43e275ca60a29732cff6f07c56f27592535ba5381e6c1525d4b9170a29",
-  "notes": "Fixes a crash when making the donation QR code."
+  "build": 152,
+  "file": "main/GamepadMaster-152.exe",
+  "size": 26137088,
+  "sha256": "0cbc28b948656fc3e30202b840872983d3f10e4ab516d0ab9ee0486e4a5e7303",
+  "notes": "Button Blitz learns timing for each controller separately (fixes the Vader 5 Pro missing every note when another controller was used before)."
 }
