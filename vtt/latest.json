@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 156,
-  "file": "vtt/GamepadMasterVTT-156.exe",
+  "build": 157,
+  "file": "vtt/GamepadMasterVTT-157.exe",
   "size": 26435072,
-  "sha256": "f1a9a455af1012970f3b68fbd79e2a430a515ecdc792066adea8e7ecb485136f",
-  "notes": "Button Blitz: a button check (in the briefing, or offered after a run with no hits) for controllers whose buttons arrive as other buttons, such as a remap in the controller's own profile."
+  "sha256": "1155d3a33596f1ccdff22ad8fd68315f3cb7df5ec3e7c7a7e16690bf31d53e2f",
+  "notes": "Controller settings: saving a change no longer pushes the page down a line."
 }

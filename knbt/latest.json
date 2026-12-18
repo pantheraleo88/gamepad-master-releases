@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 156,
-  "file": "knbt/GamepadMasterKNBT-156.exe",
-  "size": 26467840,
-  "sha256": "1dbd2f5bab60ee9aebd84434504accd02ff4d568b8569b8f46d14e9ce9721532",
-  "notes": "Button Blitz: a button check (in the briefing, or offered after a run with no hits) for controllers whose buttons arrive as other buttons, such as a remap in the controller's own profile."
+  "build": 157,
+  "file": "knbt/GamepadMasterKNBT-157.exe",
+  "size": 26466816,
+  "sha256": "572e4ef5ec7f9ffe223e1dfe2726dd7435130404b85efbfcd1ce10a4c78962c6",
+  "notes": "Controller settings: saving a change no longer pushes the page down a line."
 }
