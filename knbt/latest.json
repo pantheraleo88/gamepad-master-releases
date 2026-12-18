@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 157,
-  "file": "knbt/GamepadMasterKNBT-157.exe",
-  "size": 26466816,
-  "sha256": "572e4ef5ec7f9ffe223e1dfe2726dd7435130404b85efbfcd1ce10a4c78962c6",
-  "notes": "Controller settings: saving a change no longer pushes the page down a line."
+  "build": 158,
+  "file": "knbt/GamepadMasterKNBT-158.exe",
+  "size": 26762752,
+  "sha256": "30685825eb160cdc0dcf6c8ff48b5b484e7514ee54a7a0823b101a0becf9eff0",
+  "notes": "New: Flydigi Apex 6 / Apex 6 Pro settings page (buttons, layers, macros, sticks, triggers with weapon haptic effects, vibration, gyro and tilt, light, profiles 1-4). Every change is checked on the controller and can be undone."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 157,
-  "file": "admin/GamepadMasterExclusive-157.exe",
-  "size": 28941824,
-  "sha256": "000f2bdd3031e325eb1a761ee690ef0df9f10781f708460bdbad3dd7676a6a3b",
-  "notes": "Controller settings: saving a change no longer pushes the page down a line."
+  "build": 158,
+  "file": "admin/GamepadMasterExclusive-158.exe",
+  "size": 29237760,
+  "sha256": "e0fbe8681141ed9106ae10e2a12bdc84fa36fb07820e73fd469753f0e954563e",
+  "notes": "New: Flydigi Apex 6 / Apex 6 Pro settings page (buttons, layers, macros, sticks, triggers with weapon haptic effects, vibration, gyro and tilt, light, profiles 1-4). Every change is checked on the controller and can be undone."
 }

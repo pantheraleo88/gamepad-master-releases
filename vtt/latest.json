@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 157,
-  "file": "vtt/GamepadMasterVTT-157.exe",
-  "size": 26435072,
-  "sha256": "1155d3a33596f1ccdff22ad8fd68315f3cb7df5ec3e7c7a7e16690bf31d53e2f",
-  "notes": "Controller settings: saving a change no longer pushes the page down a line."
+  "build": 158,
+  "file": "vtt/GamepadMasterVTT-158.exe",
+  "size": 26733568,
+  "sha256": "b712051d055305cb4a80fe436ed11e802118e170ddefe1a722ba858382de4fa7",
+  "notes": "New: Flydigi Apex 6 / Apex 6 Pro settings page (buttons, layers, macros, sticks, triggers with weapon haptic effects, vibration, gyro and tilt, light, profiles 1-4). Every change is checked on the controller and can be undone."
 }
