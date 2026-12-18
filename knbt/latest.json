@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 158,
-  "file": "knbt/GamepadMasterKNBT-158.exe",
-  "size": 26762752,
-  "sha256": "30685825eb160cdc0dcf6c8ff48b5b484e7514ee54a7a0823b101a0becf9eff0",
-  "notes": "New: Flydigi Apex 6 / Apex 6 Pro settings page (buttons, layers, macros, sticks, triggers with weapon haptic effects, vibration, gyro and tilt, light, profiles 1-4). Every change is checked on the controller and can be undone."
+  "build": 159,
+  "file": "knbt/GamepadMasterKNBT-159.exe",
+  "size": 28116992,
+  "sha256": "0838e7ccef020c87e8bab85162ee6fcdf8b904cb73dfab9e94d4f08e7537da90",
+  "notes": "New: Adaptive trigger mode for Flydigi Apex 6 / 6 Pro and Apex 5. Games see a DualSense, and their trigger effects and haptics play on the Apex (motion too on the 6 Pro), always or only for games you list. Works with the released HidHide to hide the Apex from games. BEITONG: PanGu modules and pictur"
 }

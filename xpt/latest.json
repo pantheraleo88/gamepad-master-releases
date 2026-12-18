@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 158,
-  "file": "xpt/GamepadMasterXPT-158.exe",
-  "size": 26721280,
-  "sha256": "bebfef6e9c17009d0eb2fff53ceaffaa8f838b39a07c76326ff625f1295ee97e",
-  "notes": "New: Flydigi Apex 6 / Apex 6 Pro settings page (buttons, layers, macros, sticks, triggers with weapon haptic effects, vibration, gyro and tilt, light, profiles 1-4). Every change is checked on the controller and can be undone."
+  "build": 159,
+  "file": "xpt/GamepadMasterXPT-159.exe",
+  "size": 28074496,
+  "sha256": "59dd1d8875d16ee972601fe32a3ed9cb789d9720fe253556f1b7b88b24f5d144",
+  "notes": "New: Adaptive trigger mode for Flydigi Apex 6 / 6 Pro and Apex 5. Games see a DualSense, and their trigger effects and haptics play on the Apex (motion too on the 6 Pro), always or only for games you list. Works with the released HidHide to hide the Apex from games. BEITONG: PanGu modules and pictur"
 }
