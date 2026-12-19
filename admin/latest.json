@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 160,
-  "file": "admin/GamepadMasterExclusive-160.exe",
-  "size": 30753280,
-  "sha256": "45d0c1a31351628cd4c21efe3776baac5951436cbe82fc735ad4ef843997824b",
-  "notes": "Adaptive trigger: the View button is now the touchpad (Xbox layout); hold View and move the right stick to swipe, LB/RB + View for the left/right half. Button Blitz: after a run with no hits, the button check opens with any button, or by itself. Duck race (Huy Gamer Exclusive): 7 more animals, add p"
+  "build": 161,
+  "file": "admin/GamepadMasterExclusive-161.exe",
+  "size": 36759040,
+  "sha256": "c8a0a4baad10fa5f12865e517751ce43f9270e7fdb0e7f8cfa5664058d9b9681",
+  "notes": "Duck race (Huy Gamer Exclusive): all-new art with 12 animals from frog to dragon by amount donated, and 3 race scenes (countryside, seaside, snowy mountain) that never look looped, for races up to 10 minutes."
 }
