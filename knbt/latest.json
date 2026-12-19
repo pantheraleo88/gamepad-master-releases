@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 161,
-  "file": "knbt/GamepadMasterKNBT-161.exe",
-  "size": 28158464,
-  "sha256": "4ee7488da4a7da935690cd0a5614b2e9fab915d1c0666074396604c3aa0de81e",
-  "notes": "Duck race (Huy Gamer Exclusive): all-new art with 12 animals from frog to dragon by amount donated, and 3 race scenes (countryside, seaside, snowy mountain) that never look looped, for races up to 10 minutes."
+  "build": 162,
+  "file": "knbt/GamepadMasterKNBT-162.exe",
+  "size": 28160000,
+  "sha256": "cdbdba8de05e4d04beed933979e88392fd09c033e42d11a98788e244a0dcddce",
+  "notes": "Duck race (Huy Gamer Exclusive): every animal now has a real running animation (8 frames), each at its own pace."
 }

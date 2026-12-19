@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 161,
-  "file": "vtt/GamepadMasterVTT-161.exe",
-  "size": 28125184,
-  "sha256": "03476fdeafaeb36aa6e53fcc291cfaf046ddbb6f1b51f8d659222b13be0f810e",
-  "notes": "Duck race (Huy Gamer Exclusive): all-new art with 12 animals from frog to dragon by amount donated, and 3 race scenes (countryside, seaside, snowy mountain) that never look looped, for races up to 10 minutes."
+  "build": 162,
+  "file": "vtt/GamepadMasterVTT-162.exe",
+  "size": 28128256,
+  "sha256": "0935241b61674dfce7b560ffe8291924e36d5949871238cfd3e020f1a19f9da0",
+  "notes": "Duck race (Huy Gamer Exclusive): every animal now has a real running animation (8 frames), each at its own pace."
 }

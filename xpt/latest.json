@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 161,
-  "file": "xpt/GamepadMasterXPT-161.exe",
-  "size": 28113408,
-  "sha256": "30a0703a8e56d770b3d62f40ce989c3cba73417bae0b3c01f253ebf9e394ebf9",
-  "notes": "Duck race (Huy Gamer Exclusive): all-new art with 12 animals from frog to dragon by amount donated, and 3 race scenes (countryside, seaside, snowy mountain) that never look looped, for races up to 10 minutes."
+  "build": 162,
+  "file": "xpt/GamepadMasterXPT-162.exe",
+  "size": 28115968,
+  "sha256": "ef237e82625d7a25143d4c121f7f4907f676bb5da9246baf7b517b6bcbd7404c",
+  "notes": "Duck race (Huy Gamer Exclusive): every animal now has a real running animation (8 frames), each at its own pace."
 }
