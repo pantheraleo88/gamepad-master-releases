@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 159,
-  "file": "vtt/GamepadMasterVTT-159.exe",
-  "size": 28086272,
-  "sha256": "34f607c2366976b9ddaf21625440c26df91b74d3eb42bb7e4756a80275d29aff",
-  "notes": "New: Adaptive trigger mode for Flydigi Apex 6 / 6 Pro and Apex 5. Games see a DualSense, and their trigger effects and haptics play on the Apex (motion too on the 6 Pro), always or only for games you list. Works with the released HidHide to hide the Apex from games. BEITONG: PanGu modules and pictur"
+  "build": 160,
+  "file": "vtt/GamepadMasterVTT-160.exe",
+  "size": 28116992,
+  "sha256": "02e13a74a1f10a09d9807a918b0dc2e638914dc4aa8aeb2e5aa0248b62607ccd",
+  "notes": "Adaptive trigger: the View button is now the touchpad (Xbox layout); hold View and move the right stick to swipe, LB/RB + View for the left/right half. Button Blitz: after a run with no hits, the button check opens with any button, or by itself. Duck race (Huy Gamer Exclusive): 7 more animals, add p"
 }
