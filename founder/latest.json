@@ -1,9 +1,9 @@
 {
   "edition": "founder",
   "version": "1.0.0 RC",
-  "build": 163,
-  "file": "founder/GamepadMasterMasterEdition-163.exe",
-  "size": 28461056,
-  "sha256": "eec4f5816a0166badb6af02d2c4c8209032bbe3cf2e567bdb2697338d903233f",
-  "notes": "New look: account box at bottom left, coloured page groups, backgrounds, frame-rate setting, one settings layout for every brand. Quest fits small windows and leaves other controllers alone in the background. Fixes: duplicate controllers in the Collection, safer profile files."
+  "build": 164,
+  "file": "founder/GamepadMasterMasterEdition-164.exe",
+  "size": 28497920,
+  "sha256": "b87b7802ce5ab44a5dc5e88cb39c794b163dc123f05d6e32150fe589c8109eed",
+  "notes": "Gamepad Quest: Button Blitz speeds up every 2 s (Pro: lanes change buttons every 5 s), Stick Orbit has homing meteors, Trigger Fishing has sharks. Admin and Master editions: stream minigames and app donation. Staff role Controller is now Master."
 }

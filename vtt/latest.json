@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 163,
-  "file": "vtt/GamepadMasterVTT-163.exe",
-  "size": 28231680,
-  "sha256": "be39f7893bf25ab7bf1a5f8ce28a4bc6fa5d50dbd330d04848d7245de072acd4",
-  "notes": "New look: account box at bottom left, coloured page groups, backgrounds, frame-rate setting, one settings layout for every brand. Quest fits small windows and leaves other controllers alone in the background. Fixes: duplicate controllers in the Collection, safer profile files."
+  "build": 164,
+  "file": "vtt/GamepadMasterVTT-164.exe",
+  "size": 28251648,
+  "sha256": "793bea02d3dc30700fae332d590f1bd0563fd8e5f10bfaee489f4f95f148ffb8",
+  "notes": "Gamepad Quest: Button Blitz speeds up every 2 s (Pro: lanes change buttons every 5 s), Stick Orbit has homing meteors, Trigger Fishing has sharks. Admin and Master editions: stream minigames and app donation. Staff role Controller is now Master."
 }

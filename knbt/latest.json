@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 163,
-  "file": "knbt/GamepadMasterKNBT-163.exe",
-  "size": 28252160,
-  "sha256": "44deeed6f841b76aae403d3b3cdbd057d8fba02e7ba56bfa3c997fa1063fbafd",
-  "notes": "New look: account box at bottom left, coloured page groups, backgrounds, frame-rate setting, one settings layout for every brand. Quest fits small windows and leaves other controllers alone in the background. Fixes: duplicate controllers in the Collection, safer profile files."
+  "build": 164,
+  "file": "knbt/GamepadMasterKNBT-164.exe",
+  "size": 28270080,
+  "sha256": "e40b18a5434c5f3e9526825f0805cea112d807aa59e2bbc18e59570cf1976a49",
+  "notes": "Gamepad Quest: Button Blitz speeds up every 2 s (Pro: lanes change buttons every 5 s), Stick Orbit has homing meteors, Trigger Fishing has sharks. Admin and Master editions: stream minigames and app donation. Staff role Controller is now Master."
 }
