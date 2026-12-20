@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 165,
-  "file": "vtt/GamepadMasterVTT-165.exe",
-  "size": 28251648,
-  "sha256": "28ab3c5183fa1472939e5c3a46e257683f6e2c46f860a4c29efb8a02fbcce189",
-  "notes": "Fix: a crash on the Stream minigames page (the stream window's drawing surface is now let go of cleanly). Also includes build 164: Quest updates, stream minigames and donation in Admin and Master."
+  "build": 166,
+  "file": "vtt/GamepadMasterVTT-166.exe",
+  "size": 28252160,
+  "sha256": "b909cc5351bb27174d535f465c113f887e49849282fdae9b1015f422fde39b8c",
+  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
 }

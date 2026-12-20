@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 165,
-  "file": "admin/GamepadMasterExclusive-165.exe",
-  "size": 42725888,
-  "sha256": "b135f4997bb37aa44e8797612c951093edb05b5fc9eba02fa72cf6900cb79690",
-  "notes": "Fix: a crash on the Stream minigames page (the stream window's drawing surface is now let go of cleanly). Also includes build 164: Quest updates, stream minigames and donation in Admin and Master."
+  "build": 166,
+  "file": "admin/GamepadMasterExclusive-166.exe",
+  "size": 42726400,
+  "sha256": "e546d46c73305e1776fc8c33a602fdffadc6ba2d79c7b602ad4fec106df5b7c9",
+  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
 }

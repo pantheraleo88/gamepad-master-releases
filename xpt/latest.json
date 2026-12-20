@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 165,
-  "file": "xpt/GamepadMasterXPT-165.exe",
-  "size": 28239360,
-  "sha256": "60d8d24e1d300b19e99e10e63cc2e984925451ed0a438aeebb1c7a43cfafc288",
-  "notes": "Fix: a crash on the Stream minigames page (the stream window's drawing surface is now let go of cleanly). Also includes build 164: Quest updates, stream minigames and donation in Admin and Master."
+  "build": 166,
+  "file": "xpt/GamepadMasterXPT-166.exe",
+  "size": 28239872,
+  "sha256": "4fa8c9c9771e44b085fb86ede489038c63102049c54f72fb89fd036c10ea20ab",
+  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
 }
