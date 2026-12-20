@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 162,
-  "file": "admin/GamepadMasterExclusive-162.exe",
-  "size": 42601472,
-  "sha256": "b30376c56e260b094d5adfbd8b607cdcc0ceed4aae549e756681a7360dcda052",
-  "notes": "Duck race (Huy Gamer Exclusive): every animal now has a real running animation (8 frames), each at its own pace."
+  "build": 163,
+  "file": "admin/GamepadMasterExclusive-163.exe",
+  "size": 42706432,
+  "sha256": "80fecaced46fbd9903bb1d6447072c6b4227ed5dc9252b940593bfe787ba6dcd",
+  "notes": "New look: account details at the bottom left, colour-coded page groups, background themes, and a frame-rate setting (60 to 280 Hz, 120 by default). Controller settings now look the same for every brand, with trigger rumble tests, light previews, Gyroscope settings and macros laid out like the Vader "
 }
