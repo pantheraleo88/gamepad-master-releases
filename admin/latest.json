@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 164,
-  "file": "admin/GamepadMasterExclusive-164.exe",
-  "size": 42725376,
-  "sha256": "bef69e9936c18f950d4a65600cfdb74412724c1945d14db5125c0e61171c16d4",
-  "notes": "Gamepad Quest: Button Blitz speeds up every 2 s (Pro: lanes change buttons every 5 s), Stick Orbit has homing meteors, Trigger Fishing has sharks. Admin and Master editions: stream minigames and app donation. Staff role Controller is now Master."
+  "build": 165,
+  "file": "admin/GamepadMasterExclusive-165.exe",
+  "size": 42725888,
+  "sha256": "b135f4997bb37aa44e8797612c951093edb05b5fc9eba02fa72cf6900cb79690",
+  "notes": "Fix: a crash on the Stream minigames page (the stream window's drawing surface is now let go of cleanly). Also includes build 164: Quest updates, stream minigames and donation in Admin and Master."
 }

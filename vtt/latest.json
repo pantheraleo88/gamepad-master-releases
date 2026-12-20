@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 164,
-  "file": "vtt/GamepadMasterVTT-164.exe",
+  "build": 165,
+  "file": "vtt/GamepadMasterVTT-165.exe",
   "size": 28251648,
-  "sha256": "793bea02d3dc30700fae332d590f1bd0563fd8e5f10bfaee489f4f95f148ffb8",
-  "notes": "Gamepad Quest: Button Blitz speeds up every 2 s (Pro: lanes change buttons every 5 s), Stick Orbit has homing meteors, Trigger Fishing has sharks. Admin and Master editions: stream minigames and app donation. Staff role Controller is now Master."
+  "sha256": "28ab3c5183fa1472939e5c3a46e257683f6e2c46f860a4c29efb8a02fbcce189",
+  "notes": "Fix: a crash on the Stream minigames page (the stream window's drawing surface is now let go of cleanly). Also includes build 164: Quest updates, stream minigames and donation in Admin and Master."
 }
