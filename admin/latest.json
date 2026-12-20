@@ -5,5 +5,5 @@
   "file": "admin/GamepadMasterExclusive-163.exe",
   "size": 42706432,
   "sha256": "80fecaced46fbd9903bb1d6447072c6b4227ed5dc9252b940593bfe787ba6dcd",
-  "notes": "New look: account details at the bottom left, colour-coded page groups, background themes, and a frame-rate setting (60 to 280 Hz, 120 by default). Controller settings now look the same for every brand, with trigger rumble tests, light previews, Gyroscope settings and macros laid out like the Vader "
+  "notes": "New look: account box at bottom left, coloured page groups, backgrounds, frame-rate setting, one settings layout for every brand. Quest fits small windows and leaves other controllers alone in the background. Fixes: duplicate controllers in the Collection, safer profile files."
 }

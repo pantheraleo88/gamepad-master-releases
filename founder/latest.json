@@ -1,0 +1,9 @@
+{
+  "edition": "founder",
+  "version": "1.0.0 RC",
+  "build": 163,
+  "file": "founder/GamepadMasterMasterEdition-163.exe",
+  "size": 28461056,
+  "sha256": "eec4f5816a0166badb6af02d2c4c8209032bbe3cf2e567bdb2697338d903233f",
+  "notes": "New look: account box at bottom left, coloured page groups, backgrounds, frame-rate setting, one settings layout for every brand. Quest fits small windows and leaves other controllers alone in the background. Fixes: duplicate controllers in the Collection, safer profile files."
+}
