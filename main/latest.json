@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 167,
-  "file": "main/GamepadMaster-167.exe",
-  "size": 28248064,
-  "sha256": "f0eb549d5674050402a9f19a8a985bf72e5c88da162daf3423cd818a9fe08f99",
-  "notes": "Build 167: small fixes and stability improvements."
+  "build": 168,
+  "file": "main/GamepadMaster-168.exe",
+  "size": 28307968,
+  "sha256": "3a7c1ed7a6607fb247db33c418b882fd0ef4aca0291987193e2a16ec2ced941e",
+  "notes": "New: Vietnamese typing (Telex) built into every text box, VI/EN switch. Apex 6 / 6 Pro: Sound to haptics (game sound as grip vibration and trigger kicks). All Apex 6 editions recognised by name. VIP account label. Fixes."
 }

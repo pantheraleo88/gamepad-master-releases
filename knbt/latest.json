@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 167,
-  "file": "knbt/GamepadMasterKNBT-167.exe",
-  "size": 28306944,
-  "sha256": "fa3baa611266273c920eeb079b3552a1771e9f3437b2fbf197b04a60c4ae40c1",
-  "notes": "Build 167: small fixes and stability improvements."
+  "build": 168,
+  "file": "knbt/GamepadMasterKNBT-168.exe",
+  "size": 28367360,
+  "sha256": "43f91753b52dc9bcd179bc24f5e5ea97783360218ae813cb28f11b0b668667ff",
+  "notes": "New: Vietnamese typing (Telex) built into every text box, VI/EN switch. Apex 6 / 6 Pro: Sound to haptics (game sound as grip vibration and trigger kicks). All Apex 6 editions recognised by name. VIP account label. Fixes."
 }

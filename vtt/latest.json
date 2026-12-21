@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
   "version": "1.0.0 RC",
-  "build": 167,
-  "file": "vtt/GamepadMasterVTT-167.exe",
-  "size": 28281344,
-  "sha256": "2cb03f2848cb71584afdec11d2fa4c93f7f64af2b4c5e12ed47f00ba4c166935",
-  "notes": "Build 167: small fixes and stability improvements."
+  "build": 168,
+  "file": "vtt/GamepadMasterVTT-168.exe",
+  "size": 28342272,
+  "sha256": "7fb2b7aa8a9dac9e2161ef6bbc1f2be4e3b1a5ea71c25fce06cb6e49219a53a8",
+  "notes": "New: Vietnamese typing (Telex) built into every text box, VI/EN switch. Apex 6 / 6 Pro: Sound to haptics (game sound as grip vibration and trigger kicks). All Apex 6 editions recognised by name. VIP account label. Fixes."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "founder",
   "version": "1.0.0 RC",
-  "build": 167,
-  "file": "founder/GamepadMasterMasterEdition-167.exe",
-  "size": 28575232,
-  "sha256": "e0eae9d1257e2606f1e34ab61c8b219a3b02518fe7bed2dc5db0258b8bbf05c1",
-  "notes": "New: Huy Gamer on YouTube page; panel materials (Mechanical, Cyberpunk, Steampunk, Mythic) on Themes; new Master themes EVA-01 and Rescue Pups with your own background picture (darken, blur, focus)."
+  "build": 168,
+  "file": "founder/GamepadMasterMasterEdition-168.exe",
+  "size": 28637184,
+  "sha256": "76184830fdc17cb86f32f64608e80d205b31978c9baabcb4b0df283571d6d059",
+  "notes": "New: Vietnamese typing (Telex) in every text box. Apex 6 / 6 Pro: Sound to haptics. All Apex 6 editions recognised by name. Account line says Master; VIP label. Fixes."
 }

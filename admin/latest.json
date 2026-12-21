@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 167,
-  "file": "admin/GamepadMasterExclusive-167.exe",
-  "size": 42756096,
-  "sha256": "a239913bf40b5ca4bd94819ad722f03821e7cfd373eb2d1b69948ff5612ffeac",
-  "notes": "New: Huy Gamer on YouTube page (latest videos from Huy Gamer's channel; click to watch in the browser, subscribe, Shorts filter). Plus small fixes."
+  "build": 168,
+  "file": "admin/GamepadMasterExclusive-168.exe",
+  "size": 42816512,
+  "sha256": "1667f64e117a019a0e0037c0ad5f083db78265960a2f9883048bfa7e4bedbd57",
+  "notes": "New: Vietnamese typing (Telex) in every text box. Apex 6 / 6 Pro: Sound to haptics (game sound as grip vibration and trigger kicks). All Apex 6 editions recognised by name. VIP account label. Fixes."
 }
