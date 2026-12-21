@@ -1,9 +1,9 @@
 {
   "edition": "admin",
   "version": "1.0.0 RC",
-  "build": 166,
-  "file": "admin/GamepadMasterExclusive-166.exe",
-  "size": 42726400,
-  "sha256": "e546d46c73305e1776fc8c33a602fdffadc6ba2d79c7b602ad4fec106df5b7c9",
-  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
+  "build": 167,
+  "file": "admin/GamepadMasterExclusive-167.exe",
+  "size": 42756096,
+  "sha256": "a239913bf40b5ca4bd94819ad722f03821e7cfd373eb2d1b69948ff5612ffeac",
+  "notes": "New: Huy Gamer on YouTube page (latest videos from Huy Gamer's channel; click to watch in the browser, subscribe, Shorts filter). Plus small fixes."
 }

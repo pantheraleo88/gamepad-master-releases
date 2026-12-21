@@ -1,9 +1,9 @@
 {
   "edition": "founder",
   "version": "1.0.0 RC",
-  "build": 166,
-  "file": "founder/GamepadMasterMasterEdition-166.exe",
-  "size": 28498944,
-  "sha256": "00f76503dd4bdea82964b1e11ecc3c21a0a82437e3d49f70b55639d767edeb8c",
-  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
+  "build": 167,
+  "file": "founder/GamepadMasterMasterEdition-167.exe",
+  "size": 28575232,
+  "sha256": "e0eae9d1257e2606f1e34ab61c8b219a3b02518fe7bed2dc5db0258b8bbf05c1",
+  "notes": "New: Huy Gamer on YouTube page; panel materials (Mechanical, Cyberpunk, Steampunk, Mythic) on Themes; new Master themes EVA-01 and Rescue Pups with your own background picture (darken, blur, focus)."
 }

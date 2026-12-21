@@ -1,9 +1,9 @@
 {
   "edition": "main",
   "version": "1.0.0 RC",
-  "build": 166,
-  "file": "main/GamepadMaster-166.exe",
-  "size": 28217856,
-  "sha256": "61a4e4414e24631bbe0542f274000413649c60b1d5f64bb0a9c0ad95f1fb603f",
-  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
+  "build": 167,
+  "file": "main/GamepadMaster-167.exe",
+  "size": 28248064,
+  "sha256": "f0eb549d5674050402a9f19a8a985bf72e5c88da162daf3423cd818a9fe08f99",
+  "notes": "Build 167: small fixes and stability improvements."
 }

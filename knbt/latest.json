@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
   "version": "1.0.0 RC",
-  "build": 166,
-  "file": "knbt/GamepadMasterKNBT-166.exe",
-  "size": 28270592,
-  "sha256": "8dba9749830a84b3039cd2cea7e58059d1fbc316c8e1a1501df163c01b9ac0aa",
-  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
+  "build": 167,
+  "file": "knbt/GamepadMasterKNBT-167.exe",
+  "size": 28306944,
+  "sha256": "fa3baa611266273c920eeb079b3552a1771e9f3437b2fbf197b04a60c4ae40c1",
+  "notes": "Build 167: small fixes and stability improvements."
 }

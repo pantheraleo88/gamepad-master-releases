@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
   "version": "1.0.0 RC",
-  "build": 166,
-  "file": "xpt/GamepadMasterXPT-166.exe",
-  "size": 28239872,
-  "sha256": "4fa8c9c9771e44b085fb86ede489038c63102049c54f72fb89fd036c10ea20ab",
-  "notes": "App donation: clearer wording. The app is free; a donation is voluntary and comes with a thank-you gift of warranty months for one of your controllers."
+  "build": 167,
+  "file": "xpt/GamepadMasterXPT-167.exe",
+  "size": 28271104,
+  "sha256": "4678b71c3abf1438794c60e86fc04525d9b72965f080fa9a55ee3c55a714e963",
+  "notes": "Build 167: small fixes and stability improvements."
 }
