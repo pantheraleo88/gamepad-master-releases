@@ -1,9 +1,9 @@
 {
   "edition": "founder",
-  "version": "1.1.1 Alpha",
-  "build": 170,
-  "file": "founder/GamepadMasterMasterEdition-170.exe",
-  "size": 43377664,
-  "sha256": "23ed55ee7b303e30fd3e8a18c1f4129a9c6e01376797667be43a61227af3817a",
-  "notes": "Version 1.1.1 Alpha. Xbox mode now shows only for Xbox-licensed controllers (Xbox One, Xbox Series, GameSir G7 Pro); all others say XInput mode. Newer Vader 4 Pro hardware is recognised fully. The trigger motor test on Vader controllers now sends vibration."
+  "version": "1.1.2 Alpha",
+  "build": 174,
+  "file": "founder/GamepadMasterMasterEdition-174.exe",
+  "size": 43499520,
+  "sha256": "bbd625088e53db81b3695ca1a4d0619ae8892f00b7019fa424c7c57260348211",
+  "notes": "Version 1.1.2 Alpha. New settings pages for the Vader 4/5 and Apex 4/5, laid out like the Apex 6. Adaptive triggers in games on the Apex 4. Fixed: a crash while reading a Flydigi in XInput mode, changes lost during a save, and Apex 5 trigger effects not put back exactly."
 }

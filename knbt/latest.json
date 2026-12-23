@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.1.1 Alpha",
-  "build": 170,
-  "file": "knbt/GamepadMasterKNBT-170.exe",
-  "size": 28665344,
-  "sha256": "7247e7588894ba2bc87d3bf2d1dbf79dc23324e04f9f4a193dab456c7d92d122",
-  "notes": "Version 1.1.1 Alpha. Xbox mode now shows only for Xbox-licensed controllers (Xbox One, Xbox Series, GameSir G7 Pro); all others say XInput mode. Newer Vader 4 Pro hardware is recognised fully. The trigger motor test on Vader controllers now sends vibration."
+  "version": "1.1.2 Alpha",
+  "build": 174,
+  "file": "knbt/GamepadMasterKNBT-174.exe",
+  "size": 28789248,
+  "sha256": "026d0e21b52920051e7e9b9cedf788a6df9aa822986b0c04aa29141261d8c8fa",
+  "notes": "Version 1.1.2 Alpha. New settings pages for the Vader 4/5 and Apex 4/5, laid out like the Apex 6. Adaptive triggers in games on the Apex 4. Fixed: a crash while reading a Flydigi in XInput mode, changes lost during a save, and Apex 5 trigger effects not put back exactly."
 }
