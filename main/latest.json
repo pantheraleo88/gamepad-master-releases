@@ -1,9 +1,9 @@
 {
   "edition": "main",
-  "version": "1.1.0 Alpha",
-  "build": 169,
-  "file": "main/GamepadMaster-169.exe",
-  "size": 28606976,
-  "sha256": "257f05b395e8e1d0ebcfc3349a510730c0db33767290b49d4645fbe91a8e85bc",
-  "notes": "Version 1.1.0 Alpha. New: Quiz Show, a live quiz on stream (Admin, Master hosts). Apex 6 settings laid out like Space Station, sound haptics bars work. Vader 5 Pro saves more reliably. A notice when another program holds the controller. Security and stability fixes."
+  "version": "1.1.1 Alpha",
+  "build": 170,
+  "file": "main/GamepadMaster-170.exe",
+  "size": 28608512,
+  "sha256": "ba8cd8ffa3d182f92f577f07386aa58eb21bdbbadd3051b9435973e433fe74ea",
+  "notes": "Version 1.1.1 Alpha. Xbox mode now shows only for Xbox-licensed controllers (Xbox One, Xbox Series, GameSir G7 Pro); all others say XInput mode. Newer Vader 4 Pro hardware is recognised fully. The trigger motor test on Vader controllers now sends vibration."
 }

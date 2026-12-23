@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.1.0 Alpha",
-  "build": 169,
-  "file": "knbt/GamepadMasterKNBT-169.exe",
-  "size": 28662784,
-  "sha256": "2ea5ae2d28e37739261a864702f39ff833c07bdd6b49ca1a28ea6bf760e72be9",
-  "notes": "Version 1.1.0 Alpha. New: Quiz Show, a live quiz on stream (Admin, Master hosts). Apex 6 settings laid out like Space Station, sound haptics bars work. Vader 5 Pro saves more reliably. A notice when another program holds the controller. Security and stability fixes."
+  "version": "1.1.1 Alpha",
+  "build": 170,
+  "file": "knbt/GamepadMasterKNBT-170.exe",
+  "size": 28665344,
+  "sha256": "7247e7588894ba2bc87d3bf2d1dbf79dc23324e04f9f4a193dab456c7d92d122",
+  "notes": "Version 1.1.1 Alpha. Xbox mode now shows only for Xbox-licensed controllers (Xbox One, Xbox Series, GameSir G7 Pro); all others say XInput mode. Newer Vader 4 Pro hardware is recognised fully. The trigger motor test on Vader controllers now sends vibration."
 }
