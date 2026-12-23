@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.0.0 RC",
-  "build": 168,
-  "file": "vtt/GamepadMasterVTT-168.exe",
-  "size": 28342272,
-  "sha256": "7fb2b7aa8a9dac9e2161ef6bbc1f2be4e3b1a5ea71c25fce06cb6e49219a53a8",
-  "notes": "New: Vietnamese typing (Telex) built into every text box, VI/EN switch. Apex 6 / 6 Pro: Sound to haptics (game sound as grip vibration and trigger kicks). All Apex 6 editions recognised by name. VIP account label. Fixes."
+  "version": "1.1.0 Alpha",
+  "build": 169,
+  "file": "vtt/GamepadMasterVTT-169.exe",
+  "size": 28639232,
+  "sha256": "9beaed610b4296ca122e75a9c0fcf99dc83fa15895ea7b12467252cb54304fec",
+  "notes": "Version 1.1.0 Alpha. New: Quiz Show, a live quiz on stream (Admin, Master hosts). Apex 6 settings laid out like Space Station, sound haptics bars work. Vader 5 Pro saves more reliably. A notice when another program holds the controller. Security and stability fixes."
 }
