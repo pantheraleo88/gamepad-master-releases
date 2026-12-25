@@ -5,5 +5,5 @@
   "file": "vtt/GamepadMasterVTT-179.exe",
   "size": 28920320,
   "sha256": "dd08590de6f9eb247fdcde2e11e8e85a3103a7baaeeab6e1ba1a954f9bb83741",
-  "notes": "Version 1.2.1 Alpha. Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
+  "notes": "Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
 }

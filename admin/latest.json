@@ -5,5 +5,5 @@
   "file": "admin/GamepadMasterExclusive-179.exe",
   "size": 43393536,
   "sha256": "4ce9306de980dbccda741b6f05f83d5525d75615be07e61b5ee1a500f2f34799",
-  "notes": "Version 1.2.1 Alpha. Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
+  "notes": "Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
 }

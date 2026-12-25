@@ -5,5 +5,5 @@
   "file": "knbt/GamepadMasterKNBT-179.exe",
   "size": 28946432,
   "sha256": "79bf44ed0c0aa3b7d90e1445617ecd276f47273eb97c08a1bf4891759cb123ab",
-  "notes": "Version 1.2.1 Alpha. Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
+  "notes": "Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
 }
