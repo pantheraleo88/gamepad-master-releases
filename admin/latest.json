@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.1.2 Alpha",
-  "build": 174,
-  "file": "admin/GamepadMasterExclusive-174.exe",
-  "size": 43234816,
-  "sha256": "392e67e8ba439bed156a45f6c91f0fd8502e466b66a7c6e34b0e68a4040dcb71",
-  "notes": "Version 1.1.2 Alpha. New settings pages for the Vader 4/5 and Apex 4/5, laid out like the Apex 6. Adaptive triggers in games on the Apex 4. Fixed: a crash while reading a Flydigi in XInput mode, changes lost during a save, and Apex 5 trigger effects not put back exactly."
+  "version": "1.2.0 Alpha",
+  "build": 178,
+  "file": "admin/GamepadMasterExclusive-178.exe",
+  "size": 43393024,
+  "sha256": "2128b206f73b11579c66e9cce22cdd628228ec8d06b19d1e23ac89f7c1ad8787",
+  "notes": "Version 1.2.0 Alpha. New one-screen Tester and slimmer menu. New Mojhon Storm settings page: sticks, triggers, gyro, vibration. Fixed: Steam or games losing the Apex 6 with ApexSense on, a crash on Stream minigames, and Storm settings that sometimes failed to save."
 }

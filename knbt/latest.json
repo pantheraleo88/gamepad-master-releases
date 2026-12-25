@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.1.2 Alpha",
-  "build": 174,
-  "file": "knbt/GamepadMasterKNBT-174.exe",
-  "size": 28789248,
-  "sha256": "026d0e21b52920051e7e9b9cedf788a6df9aa822986b0c04aa29141261d8c8fa",
-  "notes": "Version 1.1.2 Alpha. New settings pages for the Vader 4/5 and Apex 4/5, laid out like the Apex 6. Adaptive triggers in games on the Apex 4. Fixed: a crash while reading a Flydigi in XInput mode, changes lost during a save, and Apex 5 trigger effects not put back exactly."
+  "version": "1.2.0 Alpha",
+  "build": 178,
+  "file": "knbt/GamepadMasterKNBT-178.exe",
+  "size": 28946944,
+  "sha256": "a833d150d8fb52f03a79b3f581395f0f305cf8a5bfa3aa0627105dad3610f414",
+  "notes": "Version 1.2.0 Alpha. New one-screen Tester and slimmer menu. New Mojhon Storm settings page: sticks, triggers, gyro, vibration. Fixed: Steam or games losing the Apex 6 with ApexSense on, a crash on Stream minigames, and Storm settings that sometimes failed to save."
 }
