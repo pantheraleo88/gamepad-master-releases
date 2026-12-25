@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
-  "version": "1.2.0 Alpha",
-  "build": 178,
-  "file": "xpt/GamepadMasterXPT-178.exe",
+  "version": "1.2.1 Alpha",
+  "build": 179,
+  "file": "xpt/GamepadMasterXPT-179.exe",
   "size": 28909056,
-  "sha256": "459f48693f2e98ecbd8b014b78dec63418e5cdf74fe69958e4a9b89fb21523d6",
-  "notes": "Version 1.2.0 Alpha. New one-screen Tester and slimmer menu. New Mojhon Storm settings page: sticks, triggers, gyro, vibration. Fixed: Steam or games losing the Apex 6 with ApexSense on, a crash on Stream minigames, and Storm settings that sometimes failed to save."
+  "sha256": "58501c5d46f151328e554c6cd9e48a72280d4f4b775b54eef13b1c412da60278",
+  "notes": "Version 1.2.1 Alpha. Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
 }

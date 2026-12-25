@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.2.0 Alpha",
-  "build": 178,
-  "file": "knbt/GamepadMasterKNBT-178.exe",
-  "size": 28946944,
-  "sha256": "a833d150d8fb52f03a79b3f581395f0f305cf8a5bfa3aa0627105dad3610f414",
-  "notes": "Version 1.2.0 Alpha. New one-screen Tester and slimmer menu. New Mojhon Storm settings page: sticks, triggers, gyro, vibration. Fixed: Steam or games losing the Apex 6 with ApexSense on, a crash on Stream minigames, and Storm settings that sometimes failed to save."
+  "version": "1.2.1 Alpha",
+  "build": 179,
+  "file": "knbt/GamepadMasterKNBT-179.exe",
+  "size": 28946432,
+  "sha256": "79bf44ed0c0aa3b7d90e1445617ecd276f47273eb97c08a1bf4891759cb123ab",
+  "notes": "Version 1.2.1 Alpha. Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
 }
