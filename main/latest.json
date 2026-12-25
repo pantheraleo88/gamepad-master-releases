@@ -1,9 +1,9 @@
 {
   "edition": "main",
-  "version": "1.2.1 Alpha",
-  "build": 179,
-  "file": "main/GamepadMaster-179.exe",
-  "size": 28886016,
-  "sha256": "d201600be8948f4bd6b28a5e44250b287de01770a3c68da945c48bba4622356f",
-  "notes": "Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
+  "version": "1.3.0 Alpha",
+  "build": 184,
+  "file": "main/GamepadMaster-184.exe",
+  "size": 30030848,
+  "sha256": "7a1b34922929766750d2c50ca42fca507136b5ae18de0c9bff50b658de1cb008",
+  "notes": "Version 1.3.0 Alpha. Fixed: one button press could count many times in Button Blitz and in recorded macros. Button Blitz has wider hit windows, and a miss shows in its own lane. New opening video."
 }

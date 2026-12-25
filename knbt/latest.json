@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.2.1 Alpha",
-  "build": 179,
-  "file": "knbt/GamepadMasterKNBT-179.exe",
-  "size": 28946432,
-  "sha256": "79bf44ed0c0aa3b7d90e1445617ecd276f47273eb97c08a1bf4891759cb123ab",
-  "notes": "Version 1.2.1 Alpha. Fixed: with ApexSense on, unplugging the Apex 6 no longer keeps a processor core busy. New since 1.1: a one-screen Tester, a Mojhon Storm settings page, and ApexSense that keeps working next to Steam and games."
+  "version": "1.3.0 Alpha",
+  "build": 184,
+  "file": "knbt/GamepadMasterKNBT-184.exe",
+  "size": 28979200,
+  "sha256": "6d3fb3e00f285c7ed427aa3c7980938db27ccefdff7e6959d9f5594d78c3d9b3",
+  "notes": "Version 1.3.0 Alpha. Fixed: one button press could count many times in Button Blitz and in recorded macros. Button Blitz has wider hit windows, and a miss shows in its own lane."
 }
