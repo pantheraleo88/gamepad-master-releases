@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.3.1 Alpha",
-  "build": 186,
-  "file": "admin/GamepadMasterExclusive-186.exe",
-  "size": 43892224,
-  "sha256": "3bc6db083e8d3aa945de312f83f43513d8cf655eaacc61c8f2c4050e41c47c7c",
-  "notes": "Version 1.3.1 Alpha. Trigger effects (machine gun, pistol and more) now work to pick on every Apex 6 edition, including Phantom Blade Zero. ApexSense steps aside while Forza runs, so the game finds the controller."
+  "version": "1.3.2 Alpha",
+  "build": 187,
+  "file": "admin/GamepadMasterExclusive-187.exe",
+  "size": 43899392,
+  "sha256": "fb88b169980f6b51f50b463a6a0ddee391d9c52bfb209161af306e5cf4a4eb7a",
+  "notes": "Version 1.3.2 Alpha. A controller paired over Bluetooth but switched off is no longer listed or picked as the one in use. Bluetooth controllers now say Bluetooth instead of USB."
 }
