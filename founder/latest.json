@@ -1,9 +1,9 @@
 {
   "edition": "founder",
-  "version": "1.3.0 Alpha",
-  "build": 184,
-  "file": "founder/GamepadMasterMasterEdition-184.exe",
-  "size": 43712512,
-  "sha256": "066d2d1254b6ce1c85a4a7b42cdd969dd7e204dbca04012b8dd7cc5c3898b5f0",
-  "notes": "Version 1.3.0 Alpha. Fixed: one button press could count many times in Button Blitz and in recorded macros. Button Blitz has wider hit windows, and a miss shows in its own lane. New: Forza mode, the car felt in the triggers."
+  "version": "1.3.1 Alpha",
+  "build": 186,
+  "file": "founder/GamepadMasterMasterEdition-186.exe",
+  "size": 43722240,
+  "sha256": "6049edc8780d221e33cb51ca88a2bfe8fce572e56fa3107ad9cffb85b9760932",
+  "notes": "Version 1.3.1 Alpha. Trigger effects (machine gun, pistol and more) now work to pick on every Apex 6 edition, including Phantom Blade Zero. ApexSense steps aside while Forza runs, so the game finds the controller."
 }
