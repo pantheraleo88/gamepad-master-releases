@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.3.2 Alpha",
-  "build": 187,
-  "file": "knbt/GamepadMasterKNBT-187.exe",
-  "size": 28996608,
-  "sha256": "da7aab98d98ec1831d40990e9c0780399da3f22317d64881ad7c5b81dbd675db",
-  "notes": "Version 1.3.2 Alpha. A controller paired over Bluetooth but switched off is no longer listed or picked as the one in use. Bluetooth controllers now say Bluetooth instead of USB."
+  "version": "1.4.0 Alpha",
+  "build": 191,
+  "file": "knbt/GamepadMasterKNBT-191.exe",
+  "size": 29224448,
+  "sha256": "6c58f0036cb26b585ec5c1e0afecd6b49ee8d8f5680910d498f5944e7f183151",
+  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
 }

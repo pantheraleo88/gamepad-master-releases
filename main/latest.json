@@ -1,9 +1,9 @@
 {
   "edition": "main",
-  "version": "1.3.2 Alpha",
-  "build": 187,
-  "file": "main/GamepadMaster-187.exe",
-  "size": 30047232,
-  "sha256": "c4087bd0ebb9136cb48d4ac2d3a9e9104365a5d83eb975e309253227d2f08346",
-  "notes": "Version 1.3.2 Alpha. A controller paired over Bluetooth but switched off is no longer listed or picked as the one in use. Bluetooth controllers now say Bluetooth instead of USB."
+  "version": "1.4.0 Alpha",
+  "build": 191,
+  "file": "main/GamepadMaster-191.exe",
+  "size": 30277120,
+  "sha256": "e704772cf16b1f7c468581d4811c9bc77d28f4d8bb69c5751e6a05d900e14f80",
+  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
 }

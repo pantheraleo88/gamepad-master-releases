@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.3.2 Alpha",
-  "build": 187,
-  "file": "vtt/GamepadMasterVTT-187.exe",
-  "size": 29882880,
-  "sha256": "01399218ee7c18cdf42239e23c193b49ffd03cf3b8efe0205b9c47aa0f050268",
-  "notes": "Version 1.3.2 Alpha. A controller paired over Bluetooth but switched off is no longer listed or picked as the one in use. Bluetooth controllers now say Bluetooth instead of USB."
+  "version": "1.4.0 Alpha",
+  "build": 191,
+  "file": "vtt/GamepadMasterVTT-191.exe",
+  "size": 30110208,
+  "sha256": "96cefd1c94c477d72f37e125f03b078c6db3cd73413a9c3b87697490598b3a09",
+  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
 }
