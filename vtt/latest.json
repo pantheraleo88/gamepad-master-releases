@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.4.0 Alpha",
-  "build": 191,
-  "file": "vtt/GamepadMasterVTT-191.exe",
-  "size": 30110208,
-  "sha256": "96cefd1c94c477d72f37e125f03b078c6db3cd73413a9c3b87697490598b3a09",
-  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
+  "version": "1.5.0 Alpha",
+  "build": 193,
+  "file": "vtt/GamepadMasterVTT-193.exe",
+  "size": 30130176,
+  "sha256": "7515eed318b5522dec35472ec45677f17bf84108245f528cd572aecc8a8806fc",
+  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
 }

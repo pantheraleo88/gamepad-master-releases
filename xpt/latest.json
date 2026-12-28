@@ -1,9 +1,9 @@
 {
   "edition": "xpt",
-  "version": "1.4.0 Alpha",
-  "build": 191,
-  "file": "xpt/GamepadMasterXPT-191.exe",
-  "size": 29186560,
-  "sha256": "e25c21207ecf18de5cd9a3ff09fc93f2d03914913e52e03ad4ae99d646e83e44",
-  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
+  "version": "1.5.0 Alpha",
+  "build": 193,
+  "file": "xpt/GamepadMasterXPT-193.exe",
+  "size": 29206528,
+  "sha256": "b2cf9e373be31d572a46cf6d7bb314d843e606147a4ebf369186a53a3b81b327",
+  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
 }

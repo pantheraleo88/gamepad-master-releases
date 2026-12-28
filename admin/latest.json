@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.4.0 Alpha",
-  "build": 191,
-  "file": "admin/GamepadMasterExclusive-191.exe",
-  "size": 44128256,
-  "sha256": "7691b4b9faad9495175faceb23f28e458b7dd86e88425bd9a2d2812174986496",
-  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
+  "version": "1.5.0 Alpha",
+  "build": 193,
+  "file": "admin/GamepadMasterExclusive-193.exe",
+  "size": 44149248,
+  "sha256": "af41fc93559bbb18bcc055294ee1124cdde490593342a7851b89161192562e6b",
+  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
 }

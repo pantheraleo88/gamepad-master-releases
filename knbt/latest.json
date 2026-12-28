@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.4.0 Alpha",
-  "build": 191,
-  "file": "knbt/GamepadMasterKNBT-191.exe",
-  "size": 29224448,
-  "sha256": "6c58f0036cb26b585ec5c1e0afecd6b49ee8d8f5680910d498f5944e7f183151",
-  "notes": "Version 1.4.0 Alpha. Batteries in the Windows taskbar and a warning when one is low. One button takes back a controller another program holds. More in the tray menu. Reinstall buttons for ApexSense's tools. The window opens where you left it."
+  "version": "1.5.0 Alpha",
+  "build": 193,
+  "file": "knbt/GamepadMasterKNBT-193.exe",
+  "size": 29246464,
+  "sha256": "3138fd22f3f5555a59beca9f74baab8c4075b64117c3a1c493de1f987e6e37a5",
+  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
 }
