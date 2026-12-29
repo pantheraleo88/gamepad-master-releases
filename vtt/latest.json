@@ -5,5 +5,5 @@
   "file": "vtt/GamepadMasterVTT-206.exe",
   "size": 30321664,
   "sha256": "6d67e39d52d3a60c7071358ff58783320e27c28e7d6a10292328308d3380cd4b",
-  "notes": "Version 1.6.0 Alpha. ApexSense is now called ApexDS. GameSir G7 Pro: right connection mode, settings read in a second, quicker switching. The Tester can be finished on controllers that don't send extra buttons. Vibration stops properly after an Xbox trigger test. Games in the ApexDS list now show th"
+  "notes": "Version 1.6.0 Alpha. ApexSense is now called ApexDS. GameSir G7 Pro: right connection mode, settings read in a second, quicker switching. The Tester can be finished on controllers that don't send extra buttons. Game icons in the ApexDS list."
 }
