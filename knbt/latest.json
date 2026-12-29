@@ -1,9 +1,9 @@
 {
   "edition": "knbt",
-  "version": "1.5.0 Alpha",
-  "build": 193,
-  "file": "knbt/GamepadMasterKNBT-193.exe",
-  "size": 29246464,
-  "sha256": "3138fd22f3f5555a59beca9f74baab8c4075b64117c3a1c493de1f987e6e37a5",
-  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
+  "version": "1.6.0 Alpha",
+  "build": 206,
+  "file": "knbt/GamepadMasterKNBT-206.exe",
+  "size": 29434880,
+  "sha256": "41b4a22d9dcef831e2ba6caf4023095367cecbf71ea153a1bdc6756072578b2b",
+  "notes": "Version 1.6.0 Alpha. ApexSense is now called ApexDS. GameSir G7 Pro: right connection mode, settings read in a second, quicker switching. The Tester can be finished on controllers that don't send extra buttons. Vibration stops properly after an Xbox trigger test. Games in the ApexDS list now show th"
 }

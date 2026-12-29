@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.5.0 Alpha",
-  "build": 193,
-  "file": "vtt/GamepadMasterVTT-193.exe",
-  "size": 30130176,
-  "sha256": "7515eed318b5522dec35472ec45677f17bf84108245f528cd572aecc8a8806fc",
-  "notes": "Version 1.5.0 Alpha. New: a searchable list of PC games that work with ApexSense. Fixed on the DualSense: sound to rumble no longer repeats the trigger effect, and the motors always stop when the sound does. Update if you use a DualSense."
+  "version": "1.6.0 Alpha",
+  "build": 206,
+  "file": "vtt/GamepadMasterVTT-206.exe",
+  "size": 30321664,
+  "sha256": "6d67e39d52d3a60c7071358ff58783320e27c28e7d6a10292328308d3380cd4b",
+  "notes": "Version 1.6.0 Alpha. ApexSense is now called ApexDS. GameSir G7 Pro: right connection mode, settings read in a second, quicker switching. The Tester can be finished on controllers that don't send extra buttons. Vibration stops properly after an Xbox trigger test. Games in the ApexDS list now show th"
 }
