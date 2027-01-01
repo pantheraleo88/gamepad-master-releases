@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.7.0 Alpha",
-  "build": 216,
-  "file": "admin/GamepadMasterExclusive-216.exe",
-  "size": 44787712,
-  "sha256": "ae3c590908761c9420053b3e9b36d8f5724e2b0deeb59bc678f58dbf47a45607",
-  "notes": "Version 1.7.0 Alpha. New: Black Myth: Wukong and Sekiro, felt in the grips and triggers of the Apex 4, 5 and 6. Both start switched off, on their own pages. Sound haptics on the Apex 6: settings for each game and eight feels for the grips."
+  "version": "1.8.0 Alpha",
+  "build": 222,
+  "file": "admin/GamepadMasterExclusive-222.exe",
+  "size": 44837888,
+  "sha256": "1a5a812a6bc453138422b45165b909acf2aee832fa63b6617b6250b193350bfd",
+  "notes": "Version 1.8.0 Alpha. Sekiro, clearer: a cut goes in deep, their guard stops it hard, a miss is only air. Jumps, landings, falls, wall kicks and the grappling hook are felt too. Made for Sekiro 1.06."
 }
