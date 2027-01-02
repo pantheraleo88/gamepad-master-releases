@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.8.0 Alpha",
-  "build": 222,
-  "file": "admin/GamepadMasterExclusive-222.exe",
-  "size": 44837888,
-  "sha256": "1a5a812a6bc453138422b45165b909acf2aee832fa63b6617b6250b193350bfd",
-  "notes": "Version 1.8.0 Alpha. Sekiro, clearer: a cut goes in deep, their guard stops it hard, a miss is only air. Jumps, landings, falls, wall kicks and the grappling hook are felt too. Made for Sekiro 1.06."
+  "version": "1.9.0 Alpha",
+  "build": 225,
+  "file": "admin/GamepadMasterExclusive-225.exe",
+  "size": 44888576,
+  "sha256": "c4a9c29f111d4d705b7f2a509faa4e8e15604d7979c27b586a7c1dc4e9dc7ca9",
+  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester."
 }

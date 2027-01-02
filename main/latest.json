@@ -1,9 +1,9 @@
 {
   "edition": "main",
-  "version": "1.6.0 Alpha",
-  "build": 206,
-  "file": "main/GamepadMaster-206.exe",
-  "size": 30484480,
-  "sha256": "46c4dc3da5f81c95b8899b2950144294ee15de0ac3b6d15e86429b2c30837167",
-  "notes": "Version 1.6.0 Alpha. ApexSense is now called ApexDS. GameSir G7 Pro: right connection mode, settings read in a second, quicker switching. The Tester can be finished on controllers that don't send extra buttons. Vibration stops properly after an Xbox trigger test."
+  "version": "1.9.0 Alpha",
+  "build": 225,
+  "file": "main/GamepadMaster-225.exe",
+  "size": 30952448,
+  "sha256": "0f7a04f4540181b50b5be1742cd60b3452dd8d32670a2cade481753eddceaf76",
+  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester. On the Apex 6, sound haptics now works per game, with only that game's own sound."
 }

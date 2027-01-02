@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.7.0 Alpha",
-  "build": 217,
-  "file": "vtt/GamepadMasterVTT-217.exe",
-  "size": 30747136,
-  "sha256": "fe353621af53cd792c93408fff2dbcee6034accb2b2519110b1fc25f114aaf30",
-  "notes": "Version 1.7.0 Alpha. New: Black Myth: Wukong, felt in the grips and triggers of the Apex 4, 5 and 6. It starts switched off, on its own page. Sound haptics on the Apex 6: settings for each game and eight feels for the grips."
+  "version": "1.9.0 Alpha",
+  "build": 225,
+  "file": "vtt/GamepadMasterVTT-225.exe",
+  "size": 30822400,
+  "sha256": "e7507e1b53627dafd906a82d48b9a4edbcb84658ea0e63088b79e304c94b48c7",
+  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester."
 }
