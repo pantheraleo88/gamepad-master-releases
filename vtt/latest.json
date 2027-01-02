@@ -1,9 +1,9 @@
 {
   "edition": "vtt",
-  "version": "1.9.0 Alpha",
-  "build": 225,
-  "file": "vtt/GamepadMasterVTT-225.exe",
-  "size": 30822400,
-  "sha256": "e7507e1b53627dafd906a82d48b9a4edbcb84658ea0e63088b79e304c94b48c7",
-  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester."
+  "version": "1.10.0 Alpha",
+  "build": 227,
+  "file": "vtt/GamepadMasterVTT-227.exe",
+  "size": 30831616,
+  "sha256": "2f8998d7b3b81131c3e49d9fda626895c479080f0862b0600a53d9fa3c7efc08",
+  "notes": "Version 1.10.0 Alpha. Flydigi Vader 5S Pro: all its settings now open in PC mode too, by cable and with its dongle. Choose the polling rate under General: 250 and 500 Hz for Xbox mode, 1000 Hz for PC mode. Its name is shown correctly."
 }

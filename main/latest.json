@@ -1,9 +1,9 @@
 {
   "edition": "main",
-  "version": "1.9.0 Alpha",
-  "build": 225,
-  "file": "main/GamepadMaster-225.exe",
-  "size": 30952448,
-  "sha256": "0f7a04f4540181b50b5be1742cd60b3452dd8d32670a2cade481753eddceaf76",
-  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester. On the Apex 6, sound haptics now works per game, with only that game's own sound."
+  "version": "1.10.0 Alpha",
+  "build": 227,
+  "file": "main/GamepadMaster-227.exe",
+  "size": 30962176,
+  "sha256": "b08f5aca8ca1b097fa4399d8241ce93047b135ce27b6afc6da9410be6a6b44c3",
+  "notes": "Version 1.10.0 Alpha. Flydigi Vader 5S Pro: all its settings now open in PC mode too, by cable and with its dongle. Choose the polling rate under General: 250 and 500 Hz for Xbox mode, 1000 Hz for PC mode. Its name is shown correctly."
 }

@@ -1,9 +1,9 @@
 {
   "edition": "admin",
-  "version": "1.9.0 Alpha",
-  "build": 225,
-  "file": "admin/GamepadMasterExclusive-225.exe",
-  "size": 44888576,
-  "sha256": "c4a9c29f111d4d705b7f2a509faa4e8e15604d7979c27b586a7c1dc4e9dc7ca9",
-  "notes": "Version 1.9.0 Alpha. Flydigi Vader 5S Pro in Xbox mode: buttons, sticks, triggers, vibration, light and profiles in Controller settings, and all six extra buttons in the Tester."
+  "version": "1.10.0 Alpha",
+  "build": 227,
+  "file": "admin/GamepadMasterExclusive-227.exe",
+  "size": 44897792,
+  "sha256": "1c03ccd29a349991b14e20049e981e0127b00af8e9a5948b6f924e79bb720a9a",
+  "notes": "Version 1.10.0 Alpha. Flydigi Vader 5S Pro: all its settings now open in PC mode too, by cable and with its dongle. Choose the polling rate under General: 250 and 500 Hz for Xbox mode, 1000 Hz for PC mode. Its name is shown correctly."
 }
